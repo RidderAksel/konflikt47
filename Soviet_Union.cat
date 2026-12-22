@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="40d1-39b1-1edb-3358" name="Soviet Bloc" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="40d1-39b1-1edb-3358" name="Soviet Bloc" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="8" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="85fb-de5c-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="85fb-de5c-pubN65619" name="Konflikt 47: Defiance"/>
@@ -1170,7 +1170,7 @@
                 </selectionEntry>
                 <selectionEntry type="model" import="true" name="Commissar" hidden="false" id="e082-2975-3054-0d92">
                   <infoLinks>
-                    <infoLink name="Commissar" id="e256-6149-ab06-e776" hidden="false" type="profile" targetId="7e20-d740-27fc-03f2"><modifiers><modifier type="set" value="Commissar" field="name"/><modifier type="append" value="Commissar (a single Commissar per force, not part of any Platoon Selector, as a Company Commander). Not One Step Back! - When a friendly Infantry unit fails an Order Test within 6&quot; of a Commissar, remove one model from the unit and re-roll the test." field="157b-681f-01cf-4ca5" join=", "/></modifiers></infoLink>
+                    <infoLink name="Commissar" id="e256-6149-ab06-e776" hidden="false" type="profile" targetId="7e20-d740-27fc-03f2"><modifiers><modifier type="set" value="Commissar" field="name"/><modifier type="append" value="Commissar" field="157b-681f-01cf-4ca5" join=", "/><modifier type="append" value="Not One Step Back!" field="157b-681f-01cf-4ca5" join=", "/></modifiers></infoLink>
                   </infoLinks>
                   <constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f7cc-9b5a-7edf-781a" includeChildSelections="false"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fbb6-d451-b8d1-81e3" includeChildSelections="false"/></constraints>
                 </selectionEntry>
@@ -1232,7 +1232,7 @@
                 </selectionEntry>
                 <selectionEntry type="model" import="true" name="Commissar" hidden="false" id="109c-3526-ea2d-497a">
                   <infoLinks>
-                    <infoLink name="Commissar" id="6779-cbf2-362d-fc58" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b"><modifiers><modifier type="set" value="Commissar" field="name"/><modifier type="append" value="Commissar (a single Commissar per force, not part of any Platoon Selector, as a Company Commander). Not One Step Back! - When a friendly Infantry unit fails an Order Test within 6&quot; of a Commissar, remove one model from the unit and re-roll the test." field="157b-681f-01cf-4ca5" join=", "/></modifiers></infoLink>
+                    <infoLink name="Commissar" id="6779-cbf2-362d-fc58" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b"><modifiers><modifier type="set" value="Commissar" field="name"/><modifier type="append" value="Commissar" field="157b-681f-01cf-4ca5" join=", "/><modifier type="append" value="Not One Step Back!" field="157b-681f-01cf-4ca5" join=", "/></modifiers></infoLink>
                   </infoLinks>
                   <constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="ae7a-c6c9-9ecf-939d" includeChildSelections="false"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="88b3-cc13-38c6-b19c" includeChildSelections="false"/></constraints>
                 </selectionEntry>
@@ -1294,7 +1294,7 @@
                 </selectionEntry>
                 <selectionEntry type="model" import="true" name="Commissar" hidden="false" id="fe9b-d8c9-f087-e353">
                   <infoLinks>
-                    <infoLink name="Commissar" id="f4ee-1547-16bc-dcd3" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443"><modifiers><modifier type="set" value="Commissar" field="name"/><modifier type="append" value="Commissar (a single Commissar per force, not part of any Platoon Selector, as a Company Commander). Not One Step Back! - When a friendly Infantry unit fails an Order Test within 6&quot; of a Commissar, remove one model from the unit and re-roll the test." field="157b-681f-01cf-4ca5" join=", "/></modifiers></infoLink>
+                    <infoLink name="Commissar" id="f4ee-1547-16bc-dcd3" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443"><modifiers><modifier type="set" value="Commissar" field="name"/><modifier type="append" value="Commissar" field="157b-681f-01cf-4ca5" join=", "/><modifier type="append" value="Not One Step Back!" field="157b-681f-01cf-4ca5" join=", "/></modifiers></infoLink>
                   </infoLinks>
                   <constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a1fb-6694-36ab-db71" includeChildSelections="false"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7156-1901-a43f-2235" includeChildSelections="false"/></constraints>
                 </selectionEntry>
@@ -1371,15 +1371,19 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Deadly (3) (Drugov) / Deadly (4) (Ursus Bodyguards)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Deadly (3) (Drugov)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Deadly (4) (Ursus Bodyguards)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Hard to Kill" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Large" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tough Fighters (Drugov only)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Wide Formation" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Guts 3, Rift Mastery 1, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Not One Step Back! - When a friendly Infantry unit fails an Order Test within 6&quot; of Drugov, remove one model from the unit and re-roll the test." field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Guts (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Rift Mastery (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Not One Step Back!" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       <modifier type="set-primary" value="35b8-ba8c-8c8d-ed43" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="6ff6-cf05-c498-26ac" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Svetlana Volkova and &quot;Nina&quot;" hidden="false" id="4513-3aa1-d773-a344">
@@ -1446,10 +1450,12 @@
       <modifiers>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Guts 2, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Lessons of Stalingrad - enemy models with Sniper may not pick Svetlana as a casualty after rolling to hit and damage." field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Modified PTRS-46 - using Mode a, Svetlana&apos;s PTRS-46 gains Sniper (no Team Weapon), range 36&quot; with scope. If &quot;Nina&quot; is removed, Svetlana may not execute Run Orders or fire on an Advance Order." field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Daughter of the Motherland - whilst &quot;Nina&quot; remains in play, this unit ignores negative to hit modifiers from Pin Markers. If &quot;Nina&quot; is removed as a casualty, Svetlana&apos;s Damage Value is reduced to 5+" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Guts (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Lessons of Stalingrad" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Modified PTRS-46" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Daughter of the Motherland" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Soviet Infantry Squad" hidden="false" id="8d3b-0f39-05ef-2c0c">
       <categoryLinks>
@@ -2058,11 +2064,11 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Frozen Meat - immune to damage and Pinning effects from Flamethrowers" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Frozen Meat" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Ursus Infantry" hidden="false" id="da01-398f-9292-fa20">
       <categoryLinks>
@@ -2204,7 +2210,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="564b-be47-37e9-f111" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="MMG Team" hidden="false" id="1bb1-a85f-5b38-2bc8">
@@ -3774,7 +3780,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="36ac-219c-86a2-c915" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Emplacement - starts the game with an Immobilised result; in scenarios that do not normally allow units to start on the table, place within 6&quot; of your DZE" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Emplacement" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Truck" hidden="false" id="20a0-0ccd-cc12-2297">
       <categoryLinks>
@@ -4254,7 +4260,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Recce, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Recce, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="Kazak Light Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="13ba-a5aa-9c05-2651">
@@ -4267,7 +4273,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Recce, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Recce, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="DM-40 Molot Medium Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="87e4-990b-6767-056e">
@@ -4280,7 +4286,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 6&quot; / 6&quot;-12&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Reinforced Front Armour, Slow, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Reinforced Front Armour, Slow, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="DM-40 Molot Medium Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="55df-0483-c069-1e9f">
@@ -4293,7 +4299,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 6&quot; / 6&quot;-12&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Reinforced Front Armour, Slow, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Reinforced Front Armour, Slow, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="Mahmot Heavy Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="49a2-aa15-b6fb-820e">
@@ -4650,5 +4656,5 @@
     <rule name="Not One Step Back!" id="051b-a0e8-a4a2-8742" hidden="false">
       <description>When a friendly Infantry unit fails an Order Test within 6&quot; of a Commissar (or Commissar Gregor Drugov), remove one model from the unit and re-roll the test.</description>
     </rule>
-  </sharedRules>
+  <rule name="Commissar" id="ab55-6b3d-f42e-417a" hidden="false"><description>A Soviet Bloc force can include a single Commissar, not part of any Platoon Selector, in the same way as a Company Commander.</description></rule><rule name="Daughter of the Motherland" id="fc92-cffa-d91b-8bc5" hidden="false"><description>Whilst &quot;Nina&quot; remains in play, this unit ignores negative to hit modifiers resulting from Pin Markers. If &quot;Nina&quot; is ever removed as a casualty, Svetlana's Damage Value is reduced to 5+.</description></rule><rule name="Frozen Meat" id="72a5-5345-ca91-ff13" hidden="false"><description>Moroz Gul are immune to damage and Pinning effects from Flamethrowers.</description></rule><rule name="Lessons of Stalingrad" id="8c35-3d84-9f3c-0d7f" hidden="false"><description>Enemy models with the Sniper special rule may not pick Svetlana as a casualty after having successfully rolled to hit and damage.</description></rule><rule name="Modified PTRS-46" id="e03f-33ff-3a85-e386" hidden="false"><description>When using the Mode a weapon profile, Svetlana's PTRS-46 gains the Sniper rule, except that it does not gain the Team Weapon special rule; its range becomes 36&quot; when using the scope. If &quot;Nina&quot; is ever removed as a casualty, Svetlana may not execute Run Orders, and may not fire the weapon on an Advance Order.</description></rule></sharedRules>
 </catalogue>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="8" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="24a5-18e9-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="24a5-18e9-pubN65619" name="Konflikt 47: Defiance"/>
@@ -2544,7 +2544,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Alert - enemy Infiltrators may not deploy within 18&quot; of any force that includes a Cerberus Squad" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+        <modifier type="append" value="Alert" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="British Grenadiers" hidden="false" id="d8b2-828b-c3cc-9789">
       <categoryLinks>
@@ -2666,7 +2666,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Stubborn" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Italian Bersaglieri Squad" hidden="false" id="f6c7-8f84-a385-1b3b">
       <categoryLinks>
@@ -4957,7 +4957,7 @@
             <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
-      </modifiers>
+      <modifier type="append" value="Improved HE" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
       <entryLinks>
         <entryLink import="true" name="Platoon Command Vehicle" hidden="false" id="9f03-a1b8-8364-f12c" type="selectionEntry" targetId="f605-0792-c150-4550"/>
       </entryLinks>
@@ -6213,7 +6213,7 @@
             <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
-      </modifiers>
+      <modifier type="append" value="Improved HE" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
       <entryLinks>
         <entryLink import="true" name="Platoon Command Vehicle" hidden="false" id="7f86-ef9b-aa52-b0c0" type="selectionEntry" targetId="f605-0792-c150-4550"/>
       </entryLinks>
@@ -8611,7 +8611,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">9&quot; / 9-18&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306">Medium/Light AT Gun or M17 Tesla Cannon</characteristic>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Open-Topped, Towing, Turn on the Spot</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Open-topped, Towing, Turn on the Spot</characteristic>
       </characteristics>
     </profile>
     <profile name="Jeep" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="eaa8-82a9-70d2-c62e">
@@ -8728,7 +8728,7 @@
         <characteristic name="Damage Value" typeId="2e24-8567-49fa-84a5">6+</characteristic>
         <characteristic name="Movement Rate" typeId="56ce-7d91-c4b3-8325">6&quot; / 12&quot;</characteristic>
         <characteristic name="Morale Value" typeId="133d-d932-1afb-f8e4">10+</characteristic>
-        <characteristic name="Special Rules" typeId="157b-681f-01cf-4ca5">Augmented, Bulky, Computational Systems, Fearless, First off the Line, Hard to Kill,</characteristic>
+        <characteristic name="Special Rules" typeId="157b-681f-01cf-4ca5">Augmented, Bulky, Computational Systems, Fearless, First off the Line, Hard to Kill</characteristic>
       </characteristics>
     </profile>
     <profile name="Percival Medium Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="60bc-66d8-8b3f-e858">
@@ -8925,7 +8925,7 @@
     <rule name="Lone Wanderer" id="68eb-8d9d-3baa-9f9b" hidden="false" publicationId="9a47-ac76-pubN65784">
       <description>'B for Bertie' may never be issued Orders from a Snap to Action! ability.</description>
     </rule>
-  <rule name="Automated Infantry Platoon" id="7fa5-2f32-5656-dbb2" hidden="false"><description>The range of the Data Transmission rule on Mk IIC Automated Directors and Mk II Heavy Automated Infantry units is extended to 12&quot;. Mk II Heavy Automated Infantry units in this Platoon may use the Snap to Action! ability as if they were Officers, but may only issue one Order. This must be to a unit within 6&quot; in the same Platoon that ordinarily has the First Off the Line special rule (even if it has currently lost that rule due to Data Transmission). This may not be used in conjunction with Superior Codebreaking.</description></rule></sharedRules>
+  <rule name="Automated Infantry Platoon" id="7fa5-2f32-5656-dbb2" hidden="false"><description>The range of the Data Transmission rule on Mk IIC Automated Directors and Mk II Heavy Automated Infantry units is extended to 12&quot;. Mk II Heavy Automated Infantry units in this Platoon may use the Snap to Action! ability as if they were Officers, but may only issue one Order. This must be to a unit within 6&quot; in the same Platoon that ordinarily has the First Off the Line special rule (even if it has currently lost that rule due to Data Transmission). This may not be used in conjunction with Superior Codebreaking.</description></rule><rule name="Alert" id="4718-cb53-2f0d-1347" hidden="false"><description>Enemy Infiltrators may not deploy within 18&quot; of any force that includes a Cerberus Squad.</description></rule></sharedRules>
   <entryLinks>
     <entryLink import="true" name="0. Rift Dice" hidden="false" id="038e-0a94-b9b3-7630" type="selectionEntry" targetId="4d5d-6ec5-be57-e813">
       <categoryLinks>

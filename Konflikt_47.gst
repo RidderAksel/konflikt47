@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="7" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="8" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <publications>
     <publication id="9a47-ac76-pubN65784" name="Soviet Bloc  List PDF" shortName="Rulebook"/>
     <publication id="5959-2202-86cc-49f3" name="British Commonwealth List PDF" shortName="Rulebook"/>
@@ -1966,7 +1966,7 @@ designated as Slow has a basic move rate of 6&quot; on
 an Advance Order, and 12&quot; on a Run Order.</description>
     </rule>
     <rule name="Only Human" id="8022-26f5-ad39-a8c9" hidden="false">
-      <description>Unlike other Rift units, a Falke Squad can benefit from the presence of a nearby medic.</description>
+      <description>Unlike other Rift units, this unit can benefit from the presence of a nearby Medic.</description>
     </rule>
     <rule name="Ballistic Shield" id="10ca-f765-fc85-a09f" hidden="false">
       <description>Against Small Arms fire, if a Centurion unit would not receive a Cover Save (Including from a Down Order), it receives a 5+ Cover Save instead.</description>
@@ -1997,7 +1997,9 @@ Pintle-mounted machine Guns have the Flak special rule, and firing a Flak weapon
     <rule name="Bulky" id="4c38-3b58-6478-75d3" hidden="false">
       <description>May not be mounted in Transports.</description>
     </rule>
-  </sharedRules>
+  <rule name="Limited Intelligence" id="b3fe-5983-9ec2-a335" hidden="false"><description>This unit may never capture, control, or pick up Objectives (including Intelligence Markers) in scenarios that use them. Its presence still prevents enemy units from capturing or controlling Objectives if within 3&quot;.</description></rule><rule name="Emplacement" id="71e3-0e4a-8708-cacf" hidden="false"><description>This unit starts the game with an Immobilised result. In scenarios that do not normally allow units to start on the table, place this unit within 6&quot; of your DZE.</description></rule><rule name="Spotter" id="f7cd-743f-c314-77d8" hidden="false"><description>A Spotter is a single, unarmed model with the Infiltrator special rule. It is part of the Mortar or Artillery unit that purchased it, but is not one of the crew and cannot be placed within coherency of them. The gun and its Spotter count as a single unit with one Order Die: each turn either the crew or the Spotter can be given an Order, but not both. A Spotter that has not been assigned an Order Die always counts as Down, and it can never Assault or fire at enemy units.
+
+If an Indirect Fire weapon is fired by Veteran or Regular crew, they are assumed to also see whatever any Spotter in your force can see. A Spotter can only spot for one Indirect Fire weapon per Game Turn, and switching to a different Spotter in a following turn resets Ranging In. If the gun or its team is destroyed, the Spotter is removed as a casualty. Spotters are ignored for victory conditions.</description></rule><rule name="Improved HE" id="05b0-65d5-a31e-ca32" hidden="false"><description>The HE template of this Vehicle's Anti-tank Gun is 1&quot; larger than normal: HE (2&quot;) instead of HE (1&quot;) for a Light or Medium Anti-tank Gun, or HE (3&quot;) instead of HE (2&quot;) for a Heavy Anti-tank Gun.</description></rule></sharedRules>
   <sharedProfiles>
     <profile name="Flamethrower (Vehicle)" typeId="66fc-f9ed-9d18-2f1d" typeName="Weapon" hidden="false" id="bd4a-8010-2475-3ff9">
       <characteristics>

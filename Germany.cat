@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="ef61-9e99-f070-c60b" name="Axis" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="ef61-9e99-f070-c60b" name="Axis" revision="9" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="8" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <rules>
     <rule id="a708-41da-60fe-c1b0" name="Buzz Saw" publicationId="9a47-ac76-pubN65784" page="127" hidden="false">
       <description>Axis Light and Medium Machine Guns fire one extra Shot. For Vehicle-mounted Machine Guns, first half the number of Shots before adding the extra one.</description>
@@ -27,7 +27,9 @@
     <rule name="Totenrotte Platoon" id="ecaa-96da-c2ec-2502" hidden="false">
       <description>Totenkorps units in a Totenrotte Platoon within 6&quot; of a Totenrotte Platoon Commander, Totenrotte Medic, or Nachtzehrer from the same Platoon lose the Limited Intelligence special rule, and change their Exhausted penalty to None. New Totenkorps units created by the Leichenernte (Corpse Harvest) Enhancement from Nachtzehrer in this Platoon count as part of this Platoon for these rules.</description>
     </rule>
-  </sharedRules>
+  <rule name="Specialist Medic" id="d7e9-04c9-1491-fd9a" hidden="false"><description>Whenever a friendly Totenkorps unit within 6&quot; of this model suffers damage from a ranged attack, roll a D6. On a 6, that damage is ignored and does not inflict a casualty. 'Der Erntemann' only: this also applies to his own unit, and friendly Totenkorps units within 6&quot; of him lose the Limited Intelligence special rule.</description></rule><rule name="Medical Implements" id="d51d-b174-b679-1be5" hidden="false"><description>'Der Erntemann': whenever he inflicts a casualty in Close Quarters against an enemy Infantry model of a maximum Damage Value of 6+ without the Computational Systems special rule, roll a D6. On a 4+, he may restore one Totenkorps model to the unit previously removed as a casualty, placed in coherency with the unit (it may be in base contact with a model from the unit he is engaged with). If the unit is already at or above its starting number of models, a new Totenkorps model joins it instead.
+
+Nachtzehrer: at Close Quarters its Arms have +2 Pen, rather than +4. Whenever it defeats an enemy Infantry model of a maximum Damage Value of 6+ without the Computational Systems special rule with Close Quarters attacks from its Arms or Legs, roll a D6. On a 4+, a new Totenkorps model immediately joins the nearest Totenkorps unit within 12&quot;. This can bring that unit above its starting number of models. If there is no such unit, or the model cannot be placed in formation, it is lost.</description></rule><rule name="Dead Medicine" id="eabb-4fb7-2c65-5c99" hidden="false"><description>When a friendly Totenkorps unit within 12&quot; rolls for its The Dead Rise - Again! Active Rift Enhancement, add one to the result.</description></rule><rule name="Volatile Load" id="0a65-ac51-870b-e8f4" hidden="false"><description>If this Vehicle is Knocked Out by an enemy shooting attack originating in its Rear Arc, any Infantry or Artillery unit, friend or foe, within 6&quot; immediately goes Down (if it has not yet been issued an Order, retrieve an Order Die from the Dice Bag) and suffers D6 hits at +1 Pen, with no Cover Saves allowed. Roll for each affected unit separately. If any Vehicles are affected, the hits apply to their Top Armour. Casualties caused this way do not trigger a Morale Check.</description></rule><rule name="Infernofeuer" id="882b-2d21-680b-271d" hidden="false"><description>The Vehicle Flamethrower may be fired by either Arm: the Left Arm can fire into the Left arc and the Right Arm can fire into the Right arc. If it is fired into the Forward Arc by either Arm and hits, you may re-roll the result of the D6+1 to see how many total hits it multiplies into.</description></rule><rule name="Light Schienenkanone" id="0bc1-94de-b645-cb4f" hidden="false"><description>A Schienenkanone mounted on a Panther may not be Overloaded.</description></rule><rule name="Schürzen" id="848d-f1bc-f0e7-bda7" hidden="false"><description>Anti-tank Rifles and any weapon with the Shaped Charge rule do not get a +1 Pen modifier when hitting this Vehicle's Side Armour.</description></rule><rule name="Walker Upgrade" id="78bd-d11d-4667-8c10" hidden="false"><description>Shaped Charge weapons do not halve their Pen value when rolling to damage this Vehicle.</description></rule></sharedRules>
   <publications>
     <publication name="Warlord Games App" id="40e9-4e70-feec-768d" hidden="false"/>
     <publication name="Konflikt &apos;47 Army List The Axis" id="4b5d-fc1b-6c82-4eaf" hidden="false"/>
@@ -1167,7 +1169,7 @@
       <modifiers>
         <modifier type="append" value="Advanced Body Armour" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="914f-380b-e4a4-9f6d" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="e89d-0b9d-c992-6954" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Specialist Medic - when a friendly Totenkorps unit within 6&quot; suffers damage from a ranged attack, roll a D6: on a 6 that damage is ignored" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Specialist Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Artillery Forward Observer" hidden="false" id="706e-0a04-d677-2411">
       <categoryLinks>
@@ -1575,9 +1577,12 @@
       <modifiers>
         <modifier type="append" value="Advanced Body Armour" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Deadly (3) (Gross only)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Guts 2, Rift Mastery 2, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Guts (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Rift Mastery (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       <modifier type="set-primary" value="35b8-ba8c-8c8d-ed43" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="6ff6-cf05-c498-26ac" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="&apos;Der Erntemann&apos; Oberstarzt Albrecht von Zögling" hidden="false" id="fd50-ccef-e38f-f27f">
@@ -1642,15 +1647,17 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Bulky - may not be mounted in a Transport" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Bulky" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Deadly (2) (Erntemann only)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tough Fighters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Rift Mastery 2, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Medical Implements (+1 Pen at Close Quarters)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Rift Mastery (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Medical Implements" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="8aa7-596a-f0e0-7121" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="e89d-0b9d-c992-6954" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Lumbering (lost if ever unaccompanied by Totenkorps)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Specialist Medic - when this unit, or a friendly Totenkorps unit within 6&quot;, suffers damage from a ranged attack, roll a D6: on a 6 that damage is ignored. Friendly Totenkorps units within 6&quot; lose Limited Intelligence" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Lumbering (lost if ever unaccompanied by Totenkorps)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Specialist Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Volksgrenadier Squad" hidden="false" id="2b4d-ad9f-cc92-ca0b">
       <categoryLinks>
@@ -2459,7 +2466,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Ballistic Shield (5+ Cover Save instead - see army list)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Ballistic Shield" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Stahltruppen Squad" hidden="false" id="ad02-fe12-c302-f92f">
@@ -2615,7 +2622,7 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Stubborn" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Paracadutisti Falco (Falcon) Squad" hidden="false" id="a9d2-09c2-c7aa-dbe8">
       <categoryLinks>
@@ -2689,7 +2696,7 @@
       <modifiers>
         <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Totenkorps Squad" hidden="false" id="5c63-5052-4289-5b54">
       <categoryLinks>
@@ -2746,7 +2753,7 @@
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tough Fighters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="6f29-db33-4b0c-1eb1" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="e89d-0b9d-c992-6954" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Limited Intelligence - may never capture, control, or pick up Objectives (including Intelligence Markers), but still prevent enemy units from doing so if within 3&quot;" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Lumbering" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Limited Intelligence" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Lumbering" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Schreckwulfen Squad" hidden="false" id="dfde-e591-6a74-487a">
       <categoryLinks>
@@ -2798,7 +2805,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Deadly (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Hard to Kill" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -2955,7 +2962,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       </modifiers>
@@ -4271,7 +4278,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="9fee-9004-e1a7-f05f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Walker Upgrade - Shaped Charge weapons do not halve their Pen value when rolling to damage this Vehicle" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Walker Upgrade" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Pz.Kpfl. VII Heuschrecke" hidden="false" id="197d-7c00-6990-6604">
       <categoryLinks>
@@ -4597,7 +4604,7 @@
                   </infoLinks><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a2e2-86c3-a4ac-0be1"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/></costs>
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Schürzen Armoured Skirts" hidden="false" id="ae0e-9837-6a82-e7ee">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7df0-f48f-a562-2e6d"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><modifiers><modifier type="append" value="Schürzen - Anti-tank Rifles and Shaped Charge weapons do not get +1 Pen against the Side Armour" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7df0-f48f-a562-2e6d"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><modifiers><modifier type="append" value="Schürzen" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
                 </selectionEntry>
               </selectionEntries>
               <costs>
@@ -4647,7 +4654,7 @@
                   </infoLinks><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6a4e-d790-2c47-7f4d"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/></costs>
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Schürzen Armoured Skirts" hidden="false" id="fdb6-a702-22ea-1576">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f14-13ee-08d4-fed2"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><modifiers><modifier type="append" value="Schürzen - Anti-tank Rifles and Shaped Charge weapons do not get +1 Pen against the Side Armour" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f14-13ee-08d4-fed2"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><modifiers><modifier type="append" value="Schürzen" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
                 </selectionEntry>
               </selectionEntries>
               <costs>
@@ -4697,7 +4704,7 @@
                   </infoLinks><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="62b5-0fd5-17df-94e3"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/></costs>
                 </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Schürzen Armoured Skirts" hidden="false" id="087c-44df-3e1d-95be">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bed6-dd49-3998-9fdf"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><modifiers><modifier type="append" value="Schürzen - Anti-tank Rifles and Shaped Charge weapons do not get +1 Pen against the Side Armour" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bed6-dd49-3998-9fdf"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><modifiers><modifier type="append" value="Schürzen" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
                 </selectionEntry>
               </selectionEntries>
               <costs>
@@ -5037,7 +5044,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="36ac-219c-86a2-c915" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Emplacement - starts the game with an Immobilised result; in scenarios that do not normally allow units to start on the table, place within 6&quot; of your DZE" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Emplacement" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Sd.Kfz. 234/X Puma Heavy Armoured Car" hidden="false" id="0208-9a3e-53fa-d936">
       <categoryLinks>
@@ -5844,7 +5851,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Dead Medicine - when a friendly Totenkorps within 12&quot; rolls for its The Dead Rise - Again! Enhancement, add one to the result, Medical Implements - Arms have +2 Pen rather than +4 at Close Quarters; defeating an infantry model of DV 6+ or less (no Computational Systems) with Arms or Legs generates a new Totenkorps model on a 4+, Multi-legged, Volatile Load - if Knocked Out by a shooting attack from its Rear Arc, Infantry or Artillery units within 6&quot; go Down and suffer D6 hits at +1 Pen (see army list)</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Dead Medicine, Medical Implements, Multi-legged, Volatile Load</characteristic>
       </characteristics>
     </profile>
     <profile name="Sd.Kfz. 501/1 Nachtzehrer" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="07ca-c8f3-c261-ec6d">
@@ -5857,7 +5864,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Dead Medicine - when a friendly Totenkorps within 12&quot; rolls for its The Dead Rise - Again! Enhancement, add one to the result, Medical Implements - Arms have +2 Pen rather than +4 at Close Quarters; defeating an infantry model of DV 6+ or less (no Computational Systems) with Arms or Legs generates a new Totenkorps model on a 4+, Multi-legged, Volatile Load - if Knocked Out by a shooting attack from its Rear Arc, Infantry or Artillery units within 6&quot; go Down and suffer D6 hits at +1 Pen (see army list)</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Dead Medicine, Medical Implements, Multi-legged, Volatile Load</characteristic>
       </characteristics>
     </profile>
     <profile name="Sd.Kfz. 501/4 Infernospinne" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="2104-921c-fc31-1f25">
@@ -5870,7 +5877,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Infernofeuer - the Vehicle Flamethrower may be fired by either Arm into that Arm's arc; if fired into the Forward Arc and it hits, you may re-roll the D6+1 for total hits, Multi-legged, Volatile Load - if Knocked Out by a shooting attack from its Rear Arc, Infantry or Artillery units within 6&quot; go Down and suffer D6 hits at +1 Pen (see army list)</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Infernofeuer, Multi-legged, Volatile Load</characteristic>
       </characteristics>
     </profile>
     <profile name="Sd.Kfz. 501/4 Infernospinne" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="b5d9-9ac7-0c9b-13e9">
@@ -5883,7 +5890,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Infernofeuer - the Vehicle Flamethrower may be fired by either Arm into that Arm's arc; if fired into the Forward Arc and it hits, you may re-roll the D6+1 for total hits, Multi-legged, Volatile Load - if Knocked Out by a shooting attack from its Rear Arc, Infantry or Artillery units within 6&quot; go Down and suffer D6 hits at +1 Pen (see army list)</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Infernofeuer, Multi-legged, Volatile Load</characteristic>
       </characteristics>
     </profile>
     <profile name="Panzer. IV Ausf. X mit Nachrüstsatz Panzerläufer" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="dfe4-076d-50a8-cef8">
@@ -5922,7 +5929,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="Pz.Kpfl. VII Heuschrecke" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="cb64-5024-686f-c5cd">
@@ -5935,7 +5942,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="Pz.Kpfl. V Ausf. A Thor" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="4ef9-eb7e-a64a-adb7">
@@ -6055,7 +6062,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 9&quot; / 9&quot;-18&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">8+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Light Schienenkanone (A Schienenkanone mounted on a Panther may not be Overloaded), Reinforced Front Armour</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Light Schienenkanone, Reinforced Front Armour</characteristic>
       </characteristics>
     </profile>
     <profile name="Pz.Kpfw. V Panther Ausf. X" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="189d-e62d-bd52-33d3">
@@ -6068,7 +6075,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 9&quot; / 9&quot;-18&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Light Schienenkanone (A Schienenkanone mounted on a Panther may not be Overloaded), Reinforced Front Armour</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Light Schienenkanone, Reinforced Front Armour</characteristic>
       </characteristics>
     </profile>
     <profile name="Pz.Kpfw. V Panther Ausf. X" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="f18a-8a91-f7c2-41cb">
@@ -6081,7 +6088,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 9&quot; / 9&quot;-18&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Light Schienenkanone (A Schienenkanone mounted on a Panther may not be Overloaded), Reinforced Front Armour</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Light Schienenkanone, Reinforced Front Armour</characteristic>
       </characteristics>
     </profile>
     <profile name="Pz.Kpfw. VI Königstiger Ausf. X" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="1f67-407c-7e3d-6b70">

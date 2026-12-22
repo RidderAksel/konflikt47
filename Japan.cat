@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="1f74-9131-1230-8eed" name="Empire of Japan" revision="9" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="1f74-9131-1230-8eed" name="Empire of Japan" revision="10" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="8" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="0f33-eaeb-pubN65551" name="Konflikt 47: Resurgence"/>
     <publication id="0f33-eaeb-pubN65636" name="Konflikt 47: Defiance"/>
@@ -739,7 +739,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Hard to Kill" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -1302,8 +1302,8 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="HQ Choice - An Assault Platoon may include 0-1 Kempeitai Inspirational Officer" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Strict Discipline - Friendly units within 6&quot; may re-roll failed Order Tests; friendly Empire of Japan units within 6&quot; may re-roll the D6 for the Green special rule" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="HQ Choice" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Strict Discipline" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Imperial Japanese Infantry Squad" hidden="false" id="f98e-9bcf-512d-0b59">
@@ -1667,7 +1667,7 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
+    <modifiers><modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Battle-Frame Armoured Infantry Squad" hidden="false" id="75b2-a8ef-2644-9a5c">
       <categoryLinks>
         <categoryLink name="Advanced Infantry" hidden="false" id="68fc-c9e8-ae00-4247" targetId="4e8f-ff32-454c-a8f8" primary="true"/>
@@ -1875,7 +1875,7 @@
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tough Fighters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Limited Intelligence - may never capture, control, or pick up Objectives (including Intelligence Markers), but still prevent enemy units from doing so if within 3&quot;" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Limited Intelligence" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Ghost Attack Squad" hidden="false" id="5d32-efc0-c5b1-ee56">
       <categoryLinks>
@@ -1933,7 +1933,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Hard to Kill" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -2004,7 +2004,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Deadly (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Hard to Kill" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -2158,7 +2158,7 @@
               <selectionEntries>
                 <selectionEntry type="upgrade" import="true" name="Replace Team Leader&apos;s Rifle with Type 10 Shiboru Rifle" hidden="false" id="8bd1-ab76-6930-3137">
                   <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3cd5-eb2d-021e-1d94"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="8"/></costs>
-                <categoryLinks><categoryLink name="0. Rift " hidden="false" id="c495-f4fd-725d-bb17" targetId="2d5e-e776-1751-6750" primary="false"/></categoryLinks><infoLinks><infoLink name="Type 10 Shiboru Rifle" id="06cb-3773-6d32-2c0c" hidden="false" type="profile" targetId="7f78-87f0-93ca-87f1"/><infoLink name="Crush Weapon" id="9f25-3317-6315-49a5" hidden="false" type="profile" targetId="e907-d4df-2854-f1cf"/></infoLinks><modifiers><modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
+                <categoryLinks><categoryLink name="0. Rift " hidden="false" id="c495-f4fd-725d-bb17" targetId="2d5e-e776-1751-6750" primary="false"/></categoryLinks><infoLinks><infoLink name="Type 10 Shiboru Rifle" id="06cb-3773-6d32-2c0c" hidden="false" type="profile" targetId="7f78-87f0-93ca-87f1"/><infoLink name="Crush Weapon" id="9f25-3317-6315-49a5" hidden="false" type="profile" targetId="e907-d4df-2854-f1cf"/></infoLinks><modifiers><modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Replace Assistant&apos;s Pistol with Rifle" hidden="false" id="b172-cbd3-872f-401a">
                   <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="81f1-f7db-fe8a-faea"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="1"/></costs>
                 <infoLinks><infoLink name="Rifle" id="2057-f8f4-660c-ce73" hidden="false" type="profile" targetId="8d31-809c-6f7f-96d7"/></infoLinks></selectionEntry>
@@ -2180,7 +2180,7 @@
               <selectionEntries>
                 <selectionEntry type="upgrade" import="true" name="Replace Team Leader&apos;s Rifle with Type 10 Shiboru Rifle" hidden="false" id="54af-5ad6-97d9-36e1">
                   <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e6b1-6092-540a-2832"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="8"/></costs>
-                <categoryLinks><categoryLink name="0. Rift " hidden="false" id="69e4-3ca5-c401-d98a" targetId="2d5e-e776-1751-6750" primary="false"/></categoryLinks><infoLinks><infoLink name="Type 10 Shiboru Rifle" id="f391-d04a-ae4c-d8ab" hidden="false" type="profile" targetId="7f78-87f0-93ca-87f1"/><infoLink name="Crush Weapon" id="79da-111d-f243-e41d" hidden="false" type="profile" targetId="e907-d4df-2854-f1cf"/></infoLinks><modifiers><modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
+                <categoryLinks><categoryLink name="0. Rift " hidden="false" id="69e4-3ca5-c401-d98a" targetId="2d5e-e776-1751-6750" primary="false"/></categoryLinks><infoLinks><infoLink name="Type 10 Shiboru Rifle" id="f391-d04a-ae4c-d8ab" hidden="false" type="profile" targetId="7f78-87f0-93ca-87f1"/><infoLink name="Crush Weapon" id="79da-111d-f243-e41d" hidden="false" type="profile" targetId="e907-d4df-2854-f1cf"/></infoLinks><modifiers><modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Replace Assistant&apos;s Pistol with Rifle" hidden="false" id="26f1-f6b2-46b2-2633">
                   <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2317-c31f-343c-992a"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="1"/></costs>
                 <infoLinks><infoLink name="Rifle" id="d8a2-1b7e-719b-794c" hidden="false" type="profile" targetId="8d31-809c-6f7f-96d7"/></infoLinks></selectionEntry>
@@ -3032,7 +3032,7 @@
                     <infoLinks>
                       <infoLink name="Walker Combat Blade" id="d76a-e3fc-f044-3db2" hidden="false" type="profile" targetId="e2f6-e382-2e09-da8f"><modifiers><modifier type="set" value="Arm-mounted Walker Combat Blade" field="name"/></modifiers></infoLink>
                     </infoLinks>
-                  <modifiers><modifier type="append" value="Piercing Blade - in Close Quarters against a Vehicle it may forgo Leg attacks to raise the bonus of each functioning Arm to +3 (Legs still add their +1)" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/><modifier type="append" value="Sweeping Strike - when Overrunning Infantry or Artillery, may instead roll to hit once per model in the overrun unit, hitting on 5+ at +4 Pen" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers></selectionEntry>
+                  <modifiers><modifier type="append" value="Piercing Blade" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/><modifier type="append" value="Sweeping Strike" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers></selectionEntry>
                   <selectionEntry type="upgrade" import="true" name="Arm: Type 61 Light Shiboru Cannon (replaces Walker Combat Blade)" hidden="false" id="e8fa-608d-622e-fc43">
                     <infoLinks>
                       <infoLink name="Type 61 Light Shiboru Cannon" id="e199-e89c-bf15-d65b" hidden="false" type="profile" targetId="3cfb-b3b2-3bd0-2894"><modifiers><modifier type="set" value="Arm-mounted Type 61 Light Shiboru Cannon" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
@@ -3243,7 +3243,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="36ac-219c-86a2-c915" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Rear-facing Turret Mounted Machine Gun - in a single Game Turn it may only fire into the opposite Arc of Fire to the main or Co-axial weapon" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Rear-facing Turret Mounted Machine Gun" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Type 3-Kai Shiboru Chi-Nu Medium Tank" hidden="false" id="beb2-33ae-196b-ca06">
       <categoryLinks>
@@ -3386,7 +3386,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="36ac-219c-86a2-c915" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Rear-facing Turret Mounted Machine Gun - in a single Game Turn it may only fire into the opposite Arc of Fire to the main or Co-axial weapon" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Rear-facing Turret Mounted Machine Gun" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Truck" hidden="false" id="015c-b15a-fe2b-a5c4">
       <categoryLinks>
@@ -3561,13 +3561,15 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Deadly (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Incorporeality (3+ save, no Cover)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Incorporeality" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Rift Mastery 3, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Rift Mastery (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="fd92-511b-f58f-82cc" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
       <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
@@ -3590,7 +3592,7 @@
         <characteristic name="Range" typeId="295a-27ae-9677-c2ce">6&quot;</characteristic>
         <characteristic name="Shots" typeId="5af9-7b77-35d5-906a">3</characteristic>
         <characteristic name="Pen" typeId="4c7c-9b45-83b4-cda4">+3</characteristic>
-        <characteristic name="Special Rules" typeId="459c-aa52-c6fb-811a">Assault, Rift Weapon (exhaust a Rift Die; +4 Pen when Surging)</characteristic>
+        <characteristic name="Special Rules" typeId="459c-aa52-c6fb-811a">Assault, Rift Weapon, Energy Projections</characteristic>
       </characteristics>
     </profile>
     <profile name="Fists" typeId="66fc-f9ed-9d18-2f1d" typeName="Weapon" hidden="false" id="7240-1fc0-6b2c-a181">
@@ -3803,7 +3805,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="Ghost Engine" typeId="c47c-b860-da6f-d3b0" typeName="Rift Ability" hidden="false" id="59c5-9f57-0791-05b4">
@@ -3824,7 +3826,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-legged, Vengeance in Death - if Knocked Out or abandoned, Infantry and Artillery units within 6&quot; immediately suffer D3 hits at +2 Pen (no Cover Saves) and D2 Pin Markers, rolled separately, then remove the Onryo (no Wreck)</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-Legged, Vengeance in Death</characteristic>
       </characteristics>
     </profile>
     <profile name="Type 97-Kai Shiboru Chi-Ha Light Tank" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="70eb-ee34-33f3-fd8f">
@@ -4079,5 +4081,5 @@
     <rule name="Ghost Infiltration Platoon" id="5947-b731-4e5d-f97f" hidden="false">
       <description>Once per Game, a Ghost Infiltration Platoon Commander may make use of its Bon Odori Active Rift Enhancement before executing an Advance, Run, or Fire Order, rather than after. It may use its Snap to Action! ability as part of the same Order; any Ghost Attack Squads assigned Advance, Run, or Fire Orders this way may also use their Bon Odori before they execute their Order. Whilst this Platoon's Commander remains in play (not in Reserve), Ghost Attack Squads, Shadow Warrior Squads, and Onryo Assault Walkers from the same Platoon add +1 to any Morale Test they take whilst using their Active Rift Enhancements.</description>
     </rule>
-  </sharedRules>
+  <rule name="HQ Choice" id="3130-349c-a83f-8aaf" hidden="false"><description>An Assault Platoon may include 0-1 Kempeitai Inspirational Officer.</description></rule><rule name="Strict Discipline" id="f09c-dff7-0c06-566f" hidden="false"><description>Friendly units within 6&quot; of a Kempeitai Officer may re-roll failed Order Tests. Furthermore, when a friendly Empire of Japan unit within 6&quot; of a Kempeitai Officer rolls for the Green special rule, it may re-roll the D6.</description></rule><rule name="Incorporeality" id="d89a-a071-6f3c-d3b0" hidden="false"><description>Kimura Tadaaki always receives a 3+ 'Incorporeality' save against any damage, which cannot be modified in any way. He receives no benefits from being in Cover.</description></rule><rule name="Energy Projections" id="32b0-3c8b-7cc3-94e1" hidden="false"><description>Kimura Tadaaki must exhaust a Rift Die in order to make a shooting attack using Energy Projections. In Close Quarters, he must exhaust a Rift Die to make use of them, and the effect then lasts for the entire Close Quarters sequence (a maximum of two rounds). If he does not, he makes attacks as normal (three attacks in total with no Penetration Modifier). Whilst Surging, Energy Projections have +4 Pen.</description></rule><rule name="Piercing Blade" id="0373-cbb6-f72c-bd77" hidden="false"><description>When engaged in Close Quarters against an enemy Vehicle unit, a Walker equipped with a Walker Combat Blade may use this rule. It may not make attacks with its Legs, but the bonus for each of its functioning Arms is increased to +3. Its Legs still add their +1 Modifier to the final roll if they are still functional.</description></rule><rule name="Sweeping Strike" id="7b86-d59f-bad4-47ee" hidden="false"><description>When Overrunning an enemy Infantry or Artillery unit, a Walker equipped with a Walker Combat Blade may make a Sweeping Strike instead of its usual attacks. Make a number of rolls to hit equal to the number of models in the overrun unit. Hits are scored on a 5+ and have a +4 Pen modifier.</description></rule><rule name="Vengeance in Death" id="fd9c-c54e-4bf7-34cb" hidden="false"><description>If this Walker ever suffers a Knocked Out result or would be abandoned by its crew, any Infantry or Artillery unit within 6&quot; immediately suffers D3 hits with a +2 Pen Modifier, with no Cover Saves allowed, and D2 Pin Markers. Roll for each affected unit separately. Casualties can trigger a Morale Check as if from a shooting attack. Then remove the Walker from the battlefield (it does not become a Wreck).</description></rule><rule name="Rear-facing Turret Mounted Machine Gun" id="2241-7a37-8238-c3f7" hidden="false"><description>In a single Game Turn, the Rear-facing MMG may only fire into the opposite Arc of Fire to the turret's main or Co-axial weapon.</description></rule></sharedRules>
 </catalogue>

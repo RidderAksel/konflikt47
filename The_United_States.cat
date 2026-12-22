@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="8953-4ec7-8a0f-b46c" name="USA" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="8953-4ec7-8a0f-b46c" name="USA" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="8" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="2367-9a00-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="2367-9a00-pubN65638" name="Konflikt 47: Defiance"/>
@@ -393,7 +393,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Platoon Commander - Officer" hidden="false" id="a480-9e3a-1f41-b4c6">
       <categoryLinks>
@@ -784,7 +784,7 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="7914-9802-2882-edb2" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Medic" hidden="false" id="80f8-6377-3925-0353">
       <categoryLinks>
@@ -1008,7 +1008,7 @@
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="84ae-96c4-8619-f782" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Artillery Forward Observer" hidden="false" id="ec44-43fd-c3b5-6c8a">
       <categoryLinks>
@@ -1150,7 +1150,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Modern Communications - may re-roll the D6 on the Artillery Barrage Chart" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Modern Communications" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Firefly Artillery Forward Observer" hidden="false" id="8b23-595b-01e5-f7d5">
       <categoryLinks>
@@ -1237,8 +1237,8 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Modern Communications - may re-roll the D6 on the Artillery Barrage Chart" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Modern Communications" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="aec9-2fa3-09a6-942b" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true" includeChildSelections="true"/></conditions></modifier>
       </modifiers>
     </selectionEntry>
@@ -1382,7 +1382,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Modern Communications - may re-roll the D6 on the Air Strike Chart" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Modern Communications" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Firefly Air Force Forward Observer" hidden="false" id="6eee-efe8-baeb-be5c">
       <categoryLinks>
@@ -1469,8 +1469,8 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Modern Communications - may re-roll the D6 on the Air Strike Chart" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Modern Communications" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="aec9-2fa3-09a6-942b" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true" includeChildSelections="true"/></conditions></modifier>
       </modifiers>
     </selectionEntry>
@@ -1524,9 +1524,12 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Guts 3, Rift Mastery 1, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Guts (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Rift Mastery (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       <modifier type="set-primary" value="35b8-ba8c-8c8d-ed43" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="6ff6-cf05-c498-26ac" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Roberta Wells - Firefly Hero" hidden="false" id="2fa4-5fc0-4b7a-fc8c">
@@ -1582,8 +1585,11 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Resourceful - always takes any Order Test at her unmodified Morale Value" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Guts 1, Rift Mastery 1, Luck 2" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Resourceful" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Guts (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Rift Mastery (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Luck (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="7914-9802-2882-edb2" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true" includeChildSelections="true"/></conditions></modifier>
       </modifiers>
     </selectionEntry>
@@ -1637,10 +1643,13 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Independent - may never be assigned an Order by Snap to Action!, no Morale bonus for a nearby Officer" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Resourceful - always takes any Order Test at her unmodified Morale Value" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Independent" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Resourceful" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Guts 1, Rift Mastery 1, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Guts (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Rift Mastery (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Captain Leo Bianchi, Special Service Force (SSF)" hidden="false" id="f978-6049-ac5d-5b56">
@@ -1717,13 +1726,15 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tank Hunters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Paragon Close Combat Weapon (Deadly (2), +1 Pen at Close Quarters)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-        <modifier type="append" value="Hero: Guts 2, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Paragon Close Combat Weapon" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Hero" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Guts (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+      <modifier type="append" value="Luck (1)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
       </modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Rifle Squad" hidden="false" id="88bb-46d3-1763-5982">
@@ -2268,7 +2279,7 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="5df4-02de-9b80-5b46" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Paracadutisti Firefly Airborne Squad" hidden="false" id="2d59-cc0a-20d3-17b2">
       <categoryLinks>
@@ -2340,7 +2351,7 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Stubborn" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Paragon Squad" hidden="false" id="205d-6db2-0671-4d04">
       <categoryLinks>
@@ -2430,7 +2441,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
       <modifiers>
-        <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
+        <modifier type="append" value="Fast (Infantry)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tank Hunters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -2954,7 +2965,7 @@
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="b959-14f9-5ddf-f6cd" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Only Human" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Light Artillery Team" hidden="false" id="f53d-b10e-05f2-9ac4">
       <categoryLinks>
@@ -3527,7 +3538,7 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="719f-a85b-f229-0f27">
               <infoLinks>
-                <infoLink name="Light Anti-tank Gun" id="1a59-e455-be5f-7add" hidden="false" type="profile" targetId="693f-3f41-fdce-b918"><modifiers><modifier type="set" value="Forward-facing Light Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Light Anti-tank Gun" id="1a59-e455-be5f-7add" hidden="false" type="profile" targetId="693f-3f41-fdce-b918"><modifiers><modifier type="set" value="Forward-facing Light Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="MMG - Vehicle" id="9d9e-2499-6d1b-7ae0" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Forward-facing Hull-mounted MMG" field="name"/></modifiers></infoLink>
                 <infoLink name="M3A5 Pondskater Scout Walker" id="a48d-f709-ae09-e4c3" hidden="false" type="profile" targetId="d5dc-592c-04a1-53b8"/>
               </infoLinks>
@@ -3537,7 +3548,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="8c05-121c-8c63-e129">
               <infoLinks>
-                <infoLink name="Light Anti-tank Gun" id="457a-783c-65ff-fdf0" hidden="false" type="profile" targetId="693f-3f41-fdce-b918"><modifiers><modifier type="set" value="Forward-facing Light Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Light Anti-tank Gun" id="457a-783c-65ff-fdf0" hidden="false" type="profile" targetId="693f-3f41-fdce-b918"><modifiers><modifier type="set" value="Forward-facing Light Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="MMG - Vehicle" id="beda-c131-53a3-daa6" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Forward-facing Hull-mounted MMG" field="name"/></modifiers></infoLink>
                 <infoLink name="M3A5 Pondskater Scout Walker" id="6bff-c89f-8452-ef9b" hidden="false" type="profile" targetId="9f89-fc92-fb11-7a3c"/>
               </infoLinks>
@@ -3934,7 +3945,7 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="0e1d-c6d3-8093-02a7">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="de98-97a2-38fb-d83d" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="de98-97a2-38fb-d83d" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="ae7f-26f9-21d6-f548" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="Pintle-mounted HMG" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                 <infoLink name="M8A1 Grizzly Medium Assault Walker" id="3ae0-ba9d-502c-cbaa" hidden="false" type="profile" targetId="99f2-1550-a8b2-cbca"/>
               </infoLinks>
@@ -3944,7 +3955,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="db39-e354-539d-bee1">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="0767-f382-cda3-22cd" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="0767-f382-cda3-22cd" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="3854-a551-b990-1017" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="Pintle-mounted HMG" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                 <infoLink name="M8A1 Grizzly Medium Assault Walker" id="d0e8-782d-00b5-6495" hidden="false" type="profile" targetId="37cd-8542-0450-08de"/>
               </infoLinks>
@@ -3977,7 +3988,7 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="9c7f-a3bb-c40d-9e75">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="3c9c-50d9-2cfb-4c91" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="3c9c-50d9-2cfb-4c91" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="98a5-2347-f108-4b02" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="HMG (Front and Right arcs)" field="name"/></modifiers></infoLink>
                 <infoLink name="MMG - Vehicle" id="38cf-b9d2-0722-ceee" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Forward-facing Hull-mounted MMG" field="name"/></modifiers></infoLink>
                 <infoLink name="M10A1 Grizzly II Medium Assault Walker" id="49c0-7fb2-e79f-2e1b" hidden="false" type="profile" targetId="f38e-df89-c82a-a9a2"/>
@@ -3988,7 +3999,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="93ce-3a57-89f4-aeec">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="0029-0dc8-0115-88c8" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="0029-0dc8-0115-88c8" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="0b85-8554-8b28-859d" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="HMG (Front and Right arcs)" field="name"/></modifiers></infoLink>
                 <infoLink name="MMG - Vehicle" id="0d56-1579-c363-a0b4" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Forward-facing Hull-mounted MMG" field="name"/></modifiers></infoLink>
                 <infoLink name="M10A1 Grizzly II Medium Assault Walker" id="4046-2757-60d2-cede" hidden="false" type="profile" targetId="d761-063c-5c43-ae78"/>
@@ -4010,7 +4021,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="9fee-9004-e1a7-f05f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Left and Right Arms" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/><modifier type="append" value="Rapid Fire - on a Fire Order may increase the Shots of its Medium Anti-tank Gun to 2, with -1 to hit and no HE shots" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Left and Right Arms" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/><modifier type="append" value="Rapid Fire" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="M8A4 Bruin Medium Support Walker" hidden="false" id="7bcb-51b2-3221-61e6">
       <categoryLinks>
@@ -4022,7 +4033,7 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="1ad4-b958-0084-2602">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="8564-7069-f5bf-f2b6" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="8564-7069-f5bf-f2b6" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="a3ad-560f-490f-88de" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="Pintle-mounted HMG" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                 <infoLink name="Medium Rocket System" id="942d-deae-96f5-25a0" hidden="false" type="profile" targetId="faa5-09c4-074e-d1c8"><modifiers><modifier type="set" value="Forward-facing Medium Rocket System (across both Arms)" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                 <infoLink name="M8A4 Bruin Medium Support Walker" id="2aa5-4bcc-1f99-bf4a" hidden="false" type="profile" targetId="8979-d267-4612-0562"/>
@@ -4033,7 +4044,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="0e9c-fceb-6a65-8519">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="577d-dbbe-a682-d27c" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="577d-dbbe-a682-d27c" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="6ec5-6d4d-9cc2-9cc3" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="Pintle-mounted HMG" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                 <infoLink name="Medium Rocket System" id="5263-4315-1ed9-e3cf" hidden="false" type="profile" targetId="faa5-09c4-074e-d1c8"><modifiers><modifier type="set" value="Forward-facing Medium Rocket System (across both Arms)" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                 <infoLink name="M8A4 Bruin Medium Support Walker" id="3bcd-25ad-7fcb-c403" hidden="false" type="profile" targetId="8b55-cdd4-f50b-4b84"/>
@@ -4067,7 +4078,7 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="c2bf-0bab-c03f-989f">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="8ecb-c660-adc6-80cc" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="8ecb-c660-adc6-80cc" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="7f57-389c-6b05-2de3" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="HMG (Front and Right arcs)" field="name"/></modifiers></infoLink>
                 <infoLink name="MMG - Vehicle" id="d028-c649-32fc-28de" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Forward-facing Hull-mounted MMG" field="name"/></modifiers></infoLink>
                 <infoLink name="Medium Rocket System" id="e00d-11c9-779f-7564" hidden="false" type="profile" targetId="faa5-09c4-074e-d1c8"><modifiers><modifier type="set" value="Forward-facing Medium Rocket System (across both Arms)" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
@@ -4079,7 +4090,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="be40-02af-2fb7-8c07">
               <infoLinks>
-                <infoLink name="Medium Anti-tank Gun" id="642e-fc00-2328-c1d1" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/></modifiers></infoLink>
+                <infoLink name="Medium Anti-tank Gun" id="642e-fc00-2328-c1d1" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Hull-mounted Medium Anti-tank Gun" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                 <infoLink name="HMG - Vehicle" id="1915-3523-afe4-1eed" hidden="false" type="profile" targetId="2741-52be-aaf7-6975"><modifiers><modifier type="set" value="HMG (Front and Right arcs)" field="name"/></modifiers></infoLink>
                 <infoLink name="MMG - Vehicle" id="c9a0-65ee-5ea3-1f4d" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Forward-facing Hull-mounted MMG" field="name"/></modifiers></infoLink>
                 <infoLink name="Medium Rocket System" id="6c5d-b4ae-8d6a-3ee0" hidden="false" type="profile" targetId="faa5-09c4-074e-d1c8"><modifiers><modifier type="set" value="Forward-facing Medium Rocket System (across both Arms)" field="name"/><modifier type="append" value="Flak" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
@@ -4102,7 +4113,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="9fee-9004-e1a7-f05f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Rapid Fire - on a Fire Order may increase the Shots of its Medium Anti-tank Gun to 2, with -1 to hit and no HE shots" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Rapid Fire" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="M9A2 Kodiak Close Assault Walker" hidden="false" id="54ba-dd02-9a0c-7343">
       <categoryLinks>
@@ -4535,7 +4546,7 @@
               <costs>
                 <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="178"/>
               </costs>
-            <modifiers><modifier type="append" value="Gyro-Stabilisers - the M21 Light Tesla Cannon / Light Anti-tank Gun does not suffer the -1 to hit penalty for moving and shooting" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers></selectionEntry>
+            <modifiers><modifier type="append" value="Gyro-Stabilisers" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers></selectionEntry>
           </selectionEntries>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6d0e-6055-defb-6464" includeChildSelections="false"/>
@@ -4576,7 +4587,7 @@
                   </selectionEntry>
                   <selectionEntry type="upgrade" import="true" name="Medium Anti-tank Gun and Co-axial MMG (Improved HE)" hidden="false" id="5ce0-6e43-499f-571c">
                     <infoLinks>
-                      <infoLink name="Medium Anti-tank Gun" id="a126-8505-c965-c5fe" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Turret-mounted Medium Anti-tank Gun (HE 2&quot;)" field="name"/></modifiers></infoLink>
+                      <infoLink name="Medium Anti-tank Gun" id="a126-8505-c965-c5fe" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Turret-mounted Medium Anti-tank Gun (HE 2&quot;)" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                       <infoLink name="MMG - Vehicle" id="5069-f6ce-fa7c-1ad5" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Co-axial MMG" field="name"/></modifiers></infoLink>
                     </infoLinks>
                     <costs>
@@ -4646,7 +4657,7 @@
                   </selectionEntry>
                   <selectionEntry type="upgrade" import="true" name="Medium Anti-tank Gun and Co-axial MMG (Improved HE)" hidden="false" id="7934-9106-2b8f-f0a3">
                     <infoLinks>
-                      <infoLink name="Medium Anti-tank Gun" id="a1dd-c73d-73f9-c0c1" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Turret-mounted Medium Anti-tank Gun (HE 2&quot;)" field="name"/></modifiers></infoLink>
+                      <infoLink name="Medium Anti-tank Gun" id="a1dd-c73d-73f9-c0c1" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Turret-mounted Medium Anti-tank Gun (HE 2&quot;)" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                       <infoLink name="MMG - Vehicle" id="db55-2cb0-20be-df33" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Co-axial MMG" field="name"/></modifiers></infoLink>
                     </infoLinks>
                     <costs>
@@ -4716,7 +4727,7 @@
                   </selectionEntry>
                   <selectionEntry type="upgrade" import="true" name="Medium Anti-tank Gun and Co-axial MMG (Improved HE)" hidden="false" id="6be2-0589-aa50-642f">
                     <infoLinks>
-                      <infoLink name="Medium Anti-tank Gun" id="3966-c190-cb18-9dcb" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Turret-mounted Medium Anti-tank Gun (HE 2&quot;)" field="name"/></modifiers></infoLink>
+                      <infoLink name="Medium Anti-tank Gun" id="3966-c190-cb18-9dcb" hidden="false" type="profile" targetId="8e50-62f7-7ac1-8b4a"><modifiers><modifier type="set" value="Turret-mounted Medium Anti-tank Gun (HE 2&quot;)" field="name"/><modifier type="set" value="Team Weapon, Fixed, Anti-Tank Gun, HE (2&quot;)" field="459c-aa52-c6fb-811a"/></modifiers></infoLink>
                       <infoLink name="MMG - Vehicle" id="4a18-d6b2-5ac0-3692" hidden="false" type="profile" targetId="88e5-547a-584a-aa1f"><modifiers><modifier type="set" value="Co-axial MMG" field="name"/></modifiers></infoLink>
                     </infoLinks>
                     <costs>
@@ -4768,7 +4779,7 @@
               <costs>
                 <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="310"/>
               </costs>
-            <modifiers><modifier type="append" value="Gyro-Stabilisers - the M17 Tesla Cannon / Anti-tank Gun does not suffer the -1 to hit penalty for moving and shooting" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers></selectionEntry>
+            <modifiers><modifier type="append" value="Gyro-Stabilisers" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers></selectionEntry>
           </selectionEntries>
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3490-af62-7d87-8ec1" includeChildSelections="false"/>
@@ -4836,7 +4847,7 @@
       <modifiers>
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="36ac-219c-86a2-c915" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="append" value="Emplacement - starts the game with an Immobilised result; in scenarios that do not normally allow units to start on the table, place within 6&quot; of your DZE" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
+      <modifier type="append" value="Emplacement" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="M8A3(T) Scout Car" hidden="false" id="2b46-7a15-0f32-0cde">
       <categoryLinks>
@@ -5612,7 +5623,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Open-topped, Recce, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Open-topped, Recce, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M3A2 Pondskater Scout Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="e53b-4993-33df-5a25">
@@ -5625,7 +5636,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Open-topped, Recce, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Open-topped, Recce, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M3A5 Pondskater Scout Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="d5dc-592c-04a1-53b8">
@@ -5638,7 +5649,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Improved HE (Instead of HE (1&quot;), the Light Anti-Tank Gun has HE (2&quot;)), Open-topped, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Improved HE, Open-topped, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M3A5 Pondskater Scout Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="9f89-fc92-fb11-7a3c">
@@ -5651,7 +5662,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Improved HE (Instead of HE (1&quot;), the Light Anti-Tank Gun has HE (2&quot;)), Open-topped, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Amphibious, Improved HE, Open-topped, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M5A2 Coyote Light Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="4816-302e-5025-8423">
@@ -5664,7 +5675,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Single-crew Walker, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Single-Crew Walker, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M5A2 Coyote Light Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="4e0c-aa77-8f0d-f09e">
@@ -5677,7 +5688,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Single-crew Walker, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Single-Crew Walker, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M5A5 Jackal Light Jump Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="9dcb-f62c-47cb-cc0b">
@@ -5690,7 +5701,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Single-crew Walker, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Single-Crew Walker, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M5A5 Jackal Light Jump Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="1306-33a2-d788-ebb5">
@@ -5703,7 +5714,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Single-crew Walker, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Single-Crew Walker, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M2A1 Mudskipper Jump Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="3049-cc9f-1f35-b6ba">
@@ -5716,7 +5727,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M2A1 Mudskipper Jump Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="309f-2cfb-4762-c92a">
@@ -5729,7 +5740,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M2A5 Linebacker Jump Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="d68e-2532-86a5-2288">
@@ -5742,7 +5753,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Reinforced Front Armour, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Reinforced Front Armour, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M2A5 Linebacker Jump Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="31ce-15dc-048d-dbd2">
@@ -5755,7 +5766,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Reinforced Front Armour, Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Jump, Reinforced Front Armour, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M8A1 Grizzly Medium Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="99f2-1550-a8b2-cbca">
@@ -5768,7 +5779,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M8A1 Grizzly Medium Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="37cd-8542-0450-08de">
@@ -5781,7 +5792,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M10A1 Grizzly II Medium Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="f38e-df89-c82a-a9a2">
@@ -5794,7 +5805,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Armoured Plating (Right Arm) - if the winner in a Vehicle on Vehicle Assault it does not take any damage; lost on an Arm Jammed result, Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Armoured Plating (Right Arm), Improved HE, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M10A1 Grizzly II Medium Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="d761-063c-5c43-ae78">
@@ -5807,7 +5818,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Armoured Plating (Right Arm) - if the winner in a Vehicle on Vehicle Assault it does not take any damage; lost on an Arm Jammed result, Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Armoured Plating (Right Arm), Improved HE, Two-Legged</characteristic>
       </characteristics>
     </profile>
     <profile name="M8A4 Bruin Medium Support Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="8979-d267-4612-0562">
@@ -5820,7 +5831,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE, Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M8A4 Bruin Medium Support Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="8b55-cdd4-f50b-4b84">
@@ -5833,7 +5844,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE, Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M10A4 Bruin II Medium Support Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="f0d2-73c9-9216-fffd">
@@ -5846,7 +5857,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE, Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M10A4 Bruin II Medium Support Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="9bc6-9e5b-f5c0-99ed">
@@ -5859,7 +5870,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE (Instead of HE (1&quot;), the Medium Anti-Tank Gun has HE (2&quot;)), Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Improved HE, Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M9A2 Kodiak Close Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="bb9b-ff7a-0370-cee3">
@@ -5872,7 +5883,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M9A2 Kodiak Close Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="8a2d-e89c-4c35-e256">
@@ -5885,7 +5896,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M10A5 Kodiak II Close Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="0915-a61f-7f85-cb76">
@@ -5898,7 +5909,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M10A5 Kodiak II Close Assault Walker" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="ca6c-e12b-e2ac-2a90">
@@ -5911,7 +5922,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 12&quot; / 12&quot;-24&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">10+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-legged, No Close Quarters attacks with its Arms</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Two-Legged, No Close Quarters attacks with its Arms</characteristic>
       </characteristics>
     </profile>
     <profile name="M3A4(T) Stuart Light Tank" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="26fe-b1c0-634f-4fa7">
@@ -5924,7 +5935,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 9&quot; / 9&quot;-18&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">8+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Vulnerable - All shots from weapons with a Pen value against the sides or rear benefit from an additional +1 Penetration modifier</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Vulnerable</characteristic>
       </characteristics>
     </profile>
     <profile name="M3A4(T) Stuart Light Tank" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="ec0f-60a7-5fd5-3612">
@@ -5937,7 +5948,7 @@
         <characteristic name="Movement Rate" typeId="ea3b-cc74-b8d8-a759">Up to 9&quot; / 9&quot;-18&quot;</characteristic>
         <characteristic name="Tow" typeId="af22-2776-7972-1306"/>
         <characteristic name="Morale Value" typeId="41af-11b2-6b6a-2693">9+</characteristic>
-        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Vulnerable - All shots from weapons with a Pen value against the sides or rear benefit from an additional +1 Penetration modifier</characteristic>
+        <characteristic name="Special Rules" typeId="8ac4-7bd2-d1de-db27">Vulnerable</characteristic>
       </characteristics>
     </profile>
     <profile name="M5A2(T) Stuart Light Tank" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="4a15-083d-f7c9-3c1d">
@@ -6312,5 +6323,5 @@
     <rule name="Tesla&apos;s Gift" id="c37f-2580-f11a-c704" hidden="false">
       <description>When a Rift Die is drawn from the Dice Bag, rolled, and assigned to a unit armed with any weapon with the Tesla Arc special rule, including because that unit has been assigned an Order Die and does not already have a Rift Die, you may re-roll the result.</description>
     </rule>
-  <rule name="In the Nick of Time" id="bd3f-db1e-0cf4-30e5" hidden="false"><description>When Outflanking, 'B for Bertie' automatically passes the Order Test for coming onto the board from Reserve.</description></rule><rule name="Lone Wanderer" id="71ec-a6b9-2846-ca24" hidden="false"><description>'B for Bertie' may never be issued Orders from a Snap to Action! ability.</description></rule></sharedRules>
+  <rule name="In the Nick of Time" id="bd3f-db1e-0cf4-30e5" hidden="false"><description>When Outflanking, 'B for Bertie' automatically passes the Order Test for coming onto the board from Reserve.</description></rule><rule name="Lone Wanderer" id="71ec-a6b9-2846-ca24" hidden="false"><description>'B for Bertie' may never be issued Orders from a Snap to Action! ability.</description></rule><rule name="Independent" id="0078-5862-0262-56d7" hidden="false"><description>Roberta Wells may never be assigned an Order by means of a Snap to Action!, nor does she benefit from any Morale bonus for being near a friendly Officer.</description></rule><rule name="Resourceful" id="3794-8bba-7771-89f9" hidden="false"><description>Roberta Wells always takes any Order Test she is required to make at her unmodified Morale Value.</description></rule><rule name="Modern Communications" id="93a1-f6be-b6c8-9159" hidden="false"><description>US Artillery Forward Observers may re-roll the D6 when they roll on the Artillery Barrage Chart. US Air Force Forward Observers may re-roll the D6 when they roll on the Air Strike Chart. This includes the Firefly versions of both.</description></rule><rule name="Paragon Close Combat Weapon" id="a299-f39f-a2e7-78e4" hidden="false"><description>Confers Deadly (2) and +1 Pen at Close Quarters.</description></rule><rule name="Armoured Plating (Right Arm)" id="56f9-dd4c-6707-35d0" hidden="false"><description>If this Walker is the winner in a Vehicle on Vehicle Assault, it does not take any damage. This special rule is lost if the Right Arm suffers an Arm Jammed result.</description></rule><rule name="Rapid Fire" id="9673-749a-c01b-dc9d" hidden="false"><description>When issued a Fire Order, this Walker may increase the Shots value of its Medium Anti-tank Gun to 2. If it does, it suffers a -1 to hit modifier for this attack, and may not fire HE shots.</description></rule><rule name="Vulnerable" id="86c5-9550-f639-1bde" hidden="false"><description>All shots from weapons with a Pen value against the sides or rear of an M3 Stuart benefit from an additional +1 Penetration modifier.</description></rule><rule name="Gyro-Stabilisers" id="73c3-b7b1-fa48-8c37" hidden="false"><description>If taken as Veteran, this Vehicle's Tesla Cannon or Anti-tank Gun does not suffer a -1 to hit penalty for moving and shooting.</description></rule><rule name="Computational Systems" id="26fc-d6ae-3efe-000e" hidden="false"><description>British Commonwealth units with this special rule ignore the -1 to &quot;hit&quot; penalty for moving and shooting. Units must have this special rule indicated in their Unit Profile to benefit from it.</description></rule><rule name="Friend?" id="1969-9580-64ee-e606" hidden="false"><description>'B for Bertie' may also be taken as a Hero in a United States force.</description></rule></sharedRules>
 </catalogue>
