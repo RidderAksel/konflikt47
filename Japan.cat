@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="1f74-9131-1230-8eed" name="Empire of Japan" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="1f74-9131-1230-8eed" name="Empire of Japan" revision="9" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="0f33-eaeb-pubN65551" name="Konflikt 47: Resurgence"/>
     <publication id="0f33-eaeb-pubN65636" name="Konflikt 47: Defiance"/>
@@ -200,7 +200,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntry>
+    <modifiers><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Platoon Commander - Officer" hidden="false" id="d14e-6947-30c7-74e9">
       <categoryLinks>
         <categoryLink name="Platoon Commander" hidden="false" id="ee8f-e41e-f898-9ca1" targetId="c22f-b884-37ea-9f05" primary="true"/>
@@ -386,7 +386,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntry>
+    <modifiers><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Company Commander - Officer in Battle-Frame Heavy Armour" hidden="false" id="ccaa-a28a-585f-d9e4">
       <categoryLinks>
         <categoryLink name="Company Commander" hidden="false" id="3eb4-0db8-4e1b-ad9f" targetId="35b8-ba8c-8c8d-ed43" primary="true"/>
@@ -454,7 +454,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Company Commander - Officer in Assault-Frame Heavy Armour" hidden="false" id="d9bf-dc04-26a2-9161">
       <categoryLinks>
@@ -524,7 +524,7 @@
       <modifiers>
         <modifier type="append" value="Deadly (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Platoon Commander - Officer in Battle-Frame Heavy Armour" hidden="false" id="dae7-d499-40b5-9ae9">
       <categoryLinks>
@@ -593,7 +593,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Platoon Commander - Officer in Assault-Frame Heavy Armour" hidden="false" id="14d8-a972-e79e-5558">
       <categoryLinks>
@@ -663,7 +663,7 @@
       <modifiers>
         <modifier type="append" value="Deadly (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Ghost Infiltration Platoon Commander" hidden="false" id="02d6-4ce7-9d21-07fc">
       <categoryLinks>
@@ -745,7 +745,7 @@
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="961c-2686-6088-bacd" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="8ef0-c58d-02cc-4323" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="8ef0-c58d-02cc-4323" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Medic" hidden="false" id="8212-2042-6fe0-47a2">
       <categoryLinks>
@@ -869,7 +869,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Artillery Forward Observer" hidden="false" id="9421-562f-be46-daf4">
       <categoryLinks>
@@ -993,7 +993,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Air Force Forward Observer" hidden="false" id="9cfd-99e7-cee5-9d27">
       <categoryLinks>
@@ -1117,7 +1117,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Kempeitai Inspirational Officer" hidden="false" id="422d-2f8c-1b1c-0a2d">
       <categoryLinks>
@@ -1304,7 +1304,7 @@
       <modifiers>
         <modifier type="append" value="HQ Choice - An Assault Platoon may include 0-1 Kempeitai Inspirational Officer" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Strict Discipline - Friendly units within 6&quot; may re-roll failed Order Tests; friendly Empire of Japan units within 6&quot; may re-roll the D6 for the Green special rule" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Imperial Japanese Infantry Squad" hidden="false" id="f98e-9bcf-512d-0b59">
       <categoryLinks>
@@ -1600,7 +1600,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntry>
+    <modifiers><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Imperial Japanese Shiboru Rifle Squad" hidden="false" id="0a77-8c76-3678-fc3d">
       <categoryLinks>
         <categoryLink name="Basic Infantry" hidden="false" id="1fa4-d68b-092e-5c43" targetId="ff5f-0036-a747-d5eb" primary="true"/>
@@ -1667,7 +1667,7 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
+    <modifiers><modifier type="append" value="Only Human - can benefit from the presence of a nearby Medic" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Battle-Frame Armoured Infantry Squad" hidden="false" id="75b2-a8ef-2644-9a5c">
       <categoryLinks>
         <categoryLink name="Advanced Infantry" hidden="false" id="68fc-c9e8-ae00-4247" targetId="4e8f-ff32-454c-a8f8" primary="true"/>
@@ -1747,7 +1747,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Assault-Frame Armoured Infantry Squad" hidden="false" id="50f3-9885-07b4-9e0f">
       <categoryLinks>
@@ -1820,7 +1820,7 @@
       <modifiers>
         <modifier type="append" value="Deadly (2)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Shibito Squad" hidden="false" id="14b7-85d6-6fa7-7fb9">
       <categoryLinks>
@@ -1875,7 +1875,7 @@
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tough Fighters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      <modifier type="append" value="Limited Intelligence - may never capture, control, or pick up Objectives (including Intelligence Markers), but still prevent enemy units from doing so if within 3&quot;" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
+      <modifier type="append" value="Limited Intelligence - may never capture, control, or pick up Objectives (including Intelligence Markers), but still prevent enemy units from doing so if within 3&quot;" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Ghost Attack Squad" hidden="false" id="5d32-efc0-c5b1-ee56">
       <categoryLinks>
@@ -1939,7 +1939,7 @@
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="958f-38c5-26d5-1dbb" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
-      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="9079-77a7-6e9a-50ae" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="9079-77a7-6e9a-50ae" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Shadow Warrior Squad" hidden="false" id="7779-5763-5e26-7306">
       <categoryLinks>
@@ -2010,7 +2010,7 @@
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="d761-9fca-785b-acb8" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="MMG Team" hidden="false" id="ae39-541c-41d9-be64">
       <categoryLinks>
@@ -2061,7 +2061,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="set" value="Rotate / 12&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers></selectionEntry>
+    <modifiers><modifier type="set" value="Rotate / 12&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Anti-tank Rifle Team" hidden="false" id="5c06-4e42-2b66-d9b7">
       <categoryLinks>
         <categoryLink name="Anti-tank team" hidden="false" id="6123-6f41-a44f-f07e" targetId="8449-e967-55fd-268c" primary="true"/>
@@ -2106,7 +2106,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntry>
+    <modifiers><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Battle-Frame Anti-tank Team" hidden="false" id="cc5e-d34d-98e6-fc0a">
       <categoryLinks>
         <categoryLink name="Anti-tank team" hidden="false" id="d82d-641b-16fe-3979" targetId="8449-e967-55fd-268c" primary="true"/>
@@ -2139,7 +2139,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Sniper Team" hidden="false" id="2d57-9a22-fe3b-5cba">
       <categoryLinks>
@@ -2202,7 +2202,7 @@
       <modifiers>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Sniper" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Light Mortar Team" hidden="false" id="31d9-4c31-ddbf-54ae">
       <categoryLinks>
@@ -2251,7 +2251,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntry>
+    <modifiers><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Medium Mortar Team" hidden="false" id="220b-e19e-44c8-8102">
       <categoryLinks>
         <categoryLink name="Mortar team" hidden="false" id="11d0-09ec-0fe3-dff4" targetId="ae8b-bb17-e2a6-8e2a" primary="true"/>
@@ -2311,7 +2311,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="set" value="Rotate / 12&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers></selectionEntry>
+    <modifiers><modifier type="set" value="Rotate / 12&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Heavy Mortar Team" hidden="false" id="548f-48cc-4558-5dc7">
       <categoryLinks>
         <categoryLink name="Mortar team" hidden="false" id="8fad-0fa4-bcdd-e986" targetId="ae8b-bb17-e2a6-8e2a" primary="true"/>
@@ -2374,7 +2374,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="set" value="Rotate / 12&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers></selectionEntry>
+    <modifiers><modifier type="set" value="Rotate / 12&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Flamethrower Team" hidden="false" id="d4e3-c8fd-b72f-d35c">
       <categoryLinks>
         <categoryLink name="Flamethrower Teams" hidden="false" id="5c2b-5aa5-9705-d7f5" targetId="7c55-0848-255c-9962" primary="true"/>
@@ -2421,7 +2421,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    </selectionEntry>
+    <modifiers><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Light Artillery Team" hidden="false" id="1677-d0b7-4635-b82a">
       <categoryLinks>
         <categoryLink name="Field Artillery" hidden="false" id="d57e-908e-a7dd-6366" targetId="58be-47d1-b7bf-61b1" primary="true"/>
@@ -2485,7 +2485,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers></selectionEntry>
+    <modifiers><modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Medium Artillery Team" hidden="false" id="e1a6-605d-00e6-1f83">
       <categoryLinks>
         <categoryLink name="Field Artillery" hidden="false" id="9059-651d-35eb-0132" targetId="58be-47d1-b7bf-61b1" primary="true"/>
@@ -2558,7 +2558,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers></selectionEntry>
+    <modifiers><modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Heavy Artillery Team" hidden="false" id="88ad-6081-bb9e-1866">
       <categoryLinks>
         <categoryLink name="Field Artillery" hidden="false" id="82de-71f6-93dc-b2bd" targetId="58be-47d1-b7bf-61b1" primary="true"/>
@@ -2634,7 +2634,7 @@
           </constraints>
         </selectionEntryGroup>
       </selectionEntryGroups>
-    <modifiers><modifier type="set" value="Rotate / N/A" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers></selectionEntry>
+    <modifiers><modifier type="set" value="Rotate / N/A" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers></selectionEntry>
     <selectionEntry type="unit" import="true" name="Light Anti-tank Gun Team" hidden="false" id="0de3-36d7-7f1c-fe4f">
       <categoryLinks>
         <categoryLink name="Anti-tank Gun" hidden="false" id="4ba5-8f39-09cf-92b4" targetId="fbeb-a752-fa73-99f4" primary="true"/>
@@ -2685,7 +2685,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Gun Shield" field="459c-aa52-c6fb-811a" scope="root-entry" affects="self.entries.recursive.profiles.Weapon" join=", "/>
-      <modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers>
+      <modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Medium Anti-tank Gun Team" hidden="false" id="092a-b191-7fff-9877">
       <categoryLinks>
@@ -2737,7 +2737,7 @@
       </selectionEntryGroups>
       <modifiers>
         <modifier type="append" value="Gun Shield" field="459c-aa52-c6fb-811a" scope="root-entry" affects="self.entries.recursive.profiles.Weapon" join=", "/>
-      <modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/></modifiers>
+      <modifier type="set" value="Rotate / 6&quot;" field="56ce-7d91-c4b3-8325" scope="root-entry" affects="self.entries.recursive.profiles.Soldier"/><modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Type 6 Ke-Ho Light Walker" hidden="false" id="f33c-7638-f51b-c395">
       <categoryLinks>
@@ -3569,7 +3569,7 @@
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Hero: Rift Mastery 3, Luck 1" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="fd92-511b-f58f-82cc" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
-      </modifiers>
+      <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
     </selectionEntry>
     <selectionEntry type="upgrade" import="false" name="0. Empire of Japan Rules Reference" hidden="false" id="b9e9-913d-ea99-0882">
       <categoryLinks>
@@ -3580,10 +3580,10 @@
         <infoLink name="From Nowhere" id="3105-1145-6f3e-878a" hidden="false" type="rule" targetId="09d5-9ae7-17f8-3d9c"/>
         <infoLink name="Shadow Work" id="cc6f-05f9-3c33-f39f" hidden="false" type="rule" targetId="8516-d9d4-59e2-0585"/>
         <infoLink name="Secrets of Iwo Jima" id="4462-4322-055d-2ef7" hidden="false" type="rule" targetId="e715-185a-957f-9fd7"/>
-        <infoLink name="Ghost Infiltration Platoon" id="4a09-441b-fe3f-4c23" hidden="false" type="rule" targetId="5947-b731-4e5d-f97f"/>
-      </infoLinks>
+        </infoLinks>
     </selectionEntry>
-  </selectionEntries>
+  <selectionEntry type="upgrade" import="true" name="Ghost Infiltration Platoon Rules Reference" hidden="true" id="28d5-7e97-1de4-e1f7"><categoryLinks><categoryLink name="0. Platoon Rules" hidden="false" id="2f3c-fe8a-34b1-8cc9" targetId="285b-0351-4b1c-9906" primary="true"/></categoryLinks><infoLinks><infoLink name="Ghost Infiltration Platoon" id="4a09-441b-fe3f-4c23" hidden="false" type="rule" targetId="5947-b731-4e5d-f97f"/>
+      </infoLinks><modifiers><modifier type="set" value="false" field="hidden"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true"/></conditions></modifier></modifiers><constraints><constraint type="min" value="1" field="selections" scope="force" shared="true" id="e26d-eaf2-8e40-0b5e" includeChildSelections="true" automatic="true"/><constraint type="max" value="1" field="selections" scope="force" shared="true" id="3d4e-23c6-f730-b086" includeChildSelections="true" automatic="true"/></constraints></selectionEntry></selectionEntries>
   <sharedProfiles>
     <profile name="Energy Projections" typeId="66fc-f9ed-9d18-2f1d" typeName="Weapon" hidden="false" id="8e25-a882-adab-59fa">
       <characteristics>
@@ -4027,7 +4027,7 @@
   <forceEntries>
     <forceEntry name="Ghost Infiltration Platoon" id="b75d-1f86-fc3f-4960" hidden="false" sortIndex="2">
       <categoryLinks>
-        <categoryLink name="Ghost Infiltration Commander" hidden="false" id="289a-845b-5944-abea" targetId="961c-2686-6088-bacd">
+        <categoryLink name="0. Platoon Rules" hidden="false" id="d55e-b7c7-fdb4-d8e4" targetId="285b-0351-4b1c-9906"/><categoryLink name="Ghost Infiltration Commander" hidden="false" id="289a-845b-5944-abea" targetId="961c-2686-6088-bacd">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a172-1155-6563-1d32"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="86ce-9d87-7311-1c9e"/>

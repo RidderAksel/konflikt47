@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="ef61-9e99-f070-c60b" name="Axis" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="ef61-9e99-f070-c60b" name="Axis" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <rules>
     <rule id="a708-41da-60fe-c1b0" name="Buzz Saw" publicationId="9a47-ac76-pubN65784" page="127" hidden="false">
       <description>Axis Light and Medium Machine Guns fire one extra Shot. For Vehicle-mounted Machine Guns, first half the number of Shots before adding the extra one.</description>
@@ -5465,10 +5465,10 @@
         <infoLink name="Hardened Veterans" id="15b2-d4df-4444-240b" hidden="false" type="rule" targetId="7d92-19ee-1cea-b58d"/>
         <infoLink name="Buzz Saw" id="f806-d11a-149a-861a" hidden="false" type="rule" targetId="a708-41da-60fe-c1b0"/>
         <infoLink name="Advanced Body Armour" id="e92c-141d-3f81-c9a2" hidden="false" type="rule" targetId="153b-5fa8-ae35-e780"/>
-        <infoLink name="Totenrotte Platoon" id="6088-6945-b1b7-39bd" hidden="false" type="rule" targetId="ecaa-96da-c2ec-2502"/>
-      </infoLinks>
+        </infoLinks>
     </selectionEntry>
-  </selectionEntries>
+  <selectionEntry type="upgrade" import="true" name="Totenrotte Platoon Rules Reference" hidden="true" id="0565-ccb1-297f-76fb"><categoryLinks><categoryLink name="0. Platoon Rules" hidden="false" id="f2d9-66d5-7750-208d" targetId="285b-0351-4b1c-9906" primary="true"/></categoryLinks><infoLinks><infoLink name="Totenrotte Platoon" id="6088-6945-b1b7-39bd" hidden="false" type="rule" targetId="ecaa-96da-c2ec-2502"/>
+      </infoLinks><modifiers><modifier type="set" value="false" field="hidden"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="e89d-0b9d-c992-6954" shared="true"/></conditions></modifier></modifiers><constraints><constraint type="min" value="1" field="selections" scope="force" shared="true" id="5160-7f2f-0cfe-f0ff" includeChildSelections="true" automatic="true"/><constraint type="max" value="1" field="selections" scope="force" shared="true" id="ac94-73c3-ecc6-728d" includeChildSelections="true" automatic="true"/></constraints></selectionEntry></selectionEntries>
   <sharedProfiles>
     <profile name="Fists" typeId="66fc-f9ed-9d18-2f1d" typeName="Weapon" hidden="false" id="d224-7136-2dc4-97b1">
       <characteristics>
@@ -6399,7 +6399,7 @@
   <forceEntries>
     <forceEntry name="Totenrotte Platoon" id="e89d-0b9d-c992-6954" hidden="false" sortIndex="2">
       <categoryLinks>
-        <categoryLink name="Totenrotte Commander" hidden="false" id="bc48-b10a-16c1-9e3a" targetId="8aa7-596a-f0e0-7121">
+        <categoryLink name="0. Platoon Rules" hidden="false" id="b45a-32b8-261b-dd10" targetId="285b-0351-4b1c-9906"/><categoryLink name="Totenrotte Commander" hidden="false" id="bc48-b10a-16c1-9e3a" targetId="8aa7-596a-f0e0-7121">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2bd4-f558-37e2-1a77"/>
             <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="7ec9-a6c7-2701-2f7d"/>
@@ -6442,7 +6442,12 @@
                 <repeat value="1" repeats="1" field="selections" scope="force" childId="any" shared="true" roundUp="false" includeChildSelections="false"/>
               </repeats>
             </modifier>
-          </modifiers>
+          <modifier type="decrement" value="1" field="21fc-efbe-f889-ed39">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="force" childId="285b-0351-4b1c-9906" shared="true" roundUp="false" includeChildSelections="false"/>
+              </repeats>
+            </modifier>
+            </modifiers>
         </categoryLink>
       </categoryLinks>
       <constraints>

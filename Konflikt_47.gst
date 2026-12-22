@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="6" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="7" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <publications>
     <publication id="9a47-ac76-pubN65784" name="Soviet Bloc  List PDF" shortName="Rulebook"/>
     <publication id="5959-2202-86cc-49f3" name="British Commonwealth List PDF" shortName="Rulebook"/>
@@ -103,11 +103,7 @@
     <categoryEntry name="Flamethrower Teams" id="7c55-0848-255c-9962" hidden="false"/>
     <categoryEntry name="Artillery" id="fd26-a7b5-1df8-3da2" hidden="false"/>
     <categoryEntry name="Heavy Weapons Teams" id="98af-16ec-65c4-52ed" hidden="false"/>
-    <categoryEntry name="0. Config" id="221c-efe6-1c18-acc2" hidden="false">
-      <modifiers>
-        <modifier type="set" value="true" field="hidden"/>
-      </modifiers>
-    </categoryEntry>
+    <categoryEntry name="0. Config" id="221c-efe6-1c18-acc2" hidden="false"/>
     <categoryEntry name="0. Options" id="7ed8-bccf-07e6-77e0" hidden="false"/>
     <categoryEntry name="0. Rift " id="2d5e-e776-1751-6750" hidden="false">
       <modifiers>
@@ -140,7 +136,13 @@
     <categoryEntry name="Ghost Infiltration Platoon: Onryo Assault Walkers" id="283a-bf2e-58d9-c03d" hidden="false"/>
     <categoryEntry name="Ghost Infiltration Platoon: Shadow Warrior Squads" id="d761-9fca-785b-acb8" hidden="false"/>
     <categoryEntry name="Ghost Infiltration Platoon: Kimura Tadaaki" id="fd92-511b-f58f-82cc" hidden="false"/>
-  <categoryEntry name="Commissar" id="51b6-c0cb-168c-5001" hidden="false"/><categoryEntry name="Inspirational Officer" id="9d9a-5159-d3d2-a0c6" hidden="false"/><categoryEntry name="Fast or Flight" id="5ac8-4fe1-d401-cc83" hidden="false"/><categoryEntry name="0. Rift: 2nd Die" id="96bd-19dd-177d-12e1" hidden="false"/><categoryEntry name="0. Rift: 3rd Die" id="3a2c-bf99-bc80-4ece" hidden="false"/><categoryEntry name="0. Rift: 4th Die" id="6dee-33a9-28b4-2494" hidden="false"/></categoryEntries>
+    <categoryEntry name="Commissar" id="51b6-c0cb-168c-5001" hidden="false"/>
+    <categoryEntry name="Inspirational Officer" id="9d9a-5159-d3d2-a0c6" hidden="false"/>
+    <categoryEntry name="Fast or Flight" id="5ac8-4fe1-d401-cc83" hidden="false"/>
+    <categoryEntry name="0. Rift: 2nd Die" id="96bd-19dd-177d-12e1" hidden="false"/>
+    <categoryEntry name="0. Rift: 3rd Die" id="3a2c-bf99-bc80-4ece" hidden="false"/>
+    <categoryEntry name="0. Rift: 4th Die" id="6dee-33a9-28b4-2494" hidden="false"/>
+  <categoryEntry name="0. Platoon Rules" id="285b-0351-4b1c-9906" hidden="false"/></categoryEntries>
   <forceEntries>
     <forceEntry name="Headquarters" id="6ff6-cf05-c498-26ac" hidden="false" sortIndex="9">
       <categoryLinks>
@@ -154,7 +156,12 @@
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bc13-e205-232a-8888"/>
           </constraints>
         </categoryLink>
-      <categoryLink name="Commissar" hidden="false" id="f89d-b6e3-35ff-9a92" targetId="51b6-c0cb-168c-5001"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6c9f-e4bf-81e3-77ba" includeChildSelections="false"/></constraints></categoryLink></categoryLinks>
+        <categoryLink name="Commissar" hidden="false" id="f89d-b6e3-35ff-9a92" targetId="51b6-c0cb-168c-5001">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6c9f-e4bf-81e3-77ba" includeChildSelections="false"/>
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
       <constraints>
         <constraint type="max" value="1" field="forces" scope="roster" shared="true" id="615f-2308-22ba-61e2" includeChildSelections="true" includeChildForces="true"/>
       </constraints>
@@ -248,7 +255,12 @@
             </modifier>
           </modifiers>
         </categoryLink>
-      <categoryLink name="Inspirational Officer" hidden="false" id="000b-f88e-3a56-e55e" targetId="9d9a-5159-d3d2-a0c6"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="095c-7e1e-5edf-7ad4" includeChildSelections="false"/></constraints></categoryLink></categoryLinks>
+        <categoryLink name="Inspirational Officer" hidden="false" id="000b-f88e-3a56-e55e" targetId="9d9a-5159-d3d2-a0c6">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="095c-7e1e-5edf-7ad4" includeChildSelections="false"/>
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
       <modifiers>
         <modifier type="decrement" value="1" field="4abf-065f-a6d3-e2cc">
           <repeats>
@@ -436,7 +448,12 @@
             </modifier>
           </modifiers>
         </categoryLink>
-      <categoryLink name="Anti-tank team" hidden="false" id="63ac-e668-7ca0-0673" targetId="8449-e967-55fd-268c"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8230-546d-b3ac-ce5a" includeChildSelections="false"/></constraints></categoryLink></categoryLinks>
+        <categoryLink name="Anti-tank team" hidden="false" id="63ac-e668-7ca0-0673" targetId="8449-e967-55fd-268c">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8230-546d-b3ac-ce5a" includeChildSelections="false"/>
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
       <modifiers>
         <modifier type="increment" value="1" field="fef0-6bb6-5751-124f">
           <repeats>
@@ -474,7 +491,12 @@
             <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="9831-9132-a6eb-f1b6"/>
           </constraints>
         </categoryLink>
-      <categoryLink name="Seconded Hero Unit" hidden="false" id="225d-7000-e627-e836" targetId="3fa8-2b18-d363-62c4"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0a35-5426-a323-b5d2" includeChildSelections="false"/></constraints></categoryLink></categoryLinks>
+        <categoryLink name="Seconded Hero Unit" hidden="false" id="225d-7000-e627-e836" targetId="3fa8-2b18-d363-62c4">
+          <constraints>
+            <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0a35-5426-a323-b5d2" includeChildSelections="false"/>
+          </constraints>
+        </categoryLink>
+      </categoryLinks>
     </forceEntry>
     <forceEntry name="Artillery Platoon" id="7fda-41bb-ed70-3523" hidden="false" sortIndex="5">
       <constraints>
@@ -625,7 +647,8 @@
         <categoryLink name="Machine Gun team" hidden="false" id="4be4-3caf-b1d3-3240" targetId="2f03-42ea-6b7c-b39f">
           <constraints>
             <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="8560-71bc-2e69-0ee8"/>
-          <constraint type="max" value="5" field="selections" scope="parent" shared="true" id="a536-eb3f-f0b6-530b" includeChildSelections="false"/></constraints>
+            <constraint type="max" value="5" field="selections" scope="parent" shared="true" id="a536-eb3f-f0b6-530b" includeChildSelections="false"/>
+          </constraints>
           <modifiers>
             <modifier type="decrement" value="1" field="8560-71bc-2e69-0ee8">
               <repeats>
@@ -637,7 +660,8 @@
         <categoryLink name="Mortar team" hidden="false" id="4efe-9181-729e-36cc" targetId="ae8b-bb17-e2a6-8e2a">
           <constraints>
             <constraint type="min" value="2" field="selections" scope="parent" shared="true" id="b671-20f4-b20c-ebee"/>
-          <constraint type="max" value="5" field="selections" scope="parent" shared="true" id="5106-0618-a7d2-7a84" includeChildSelections="false"/></constraints>
+            <constraint type="max" value="5" field="selections" scope="parent" shared="true" id="5106-0618-a7d2-7a84" includeChildSelections="false"/>
+          </constraints>
           <modifiers>
             <modifier type="decrement" value="1" field="b671-20f4-b20c-ebee">
               <repeats>
@@ -646,7 +670,11 @@
             </modifier>
           </modifiers>
         </categoryLink>
-        <categoryLink name="Anti-tank team" hidden="false" id="41bc-ea94-e453-f59d" targetId="8449-e967-55fd-268c"><constraints><constraint type="max" value="3" field="selections" scope="parent" shared="true" id="126f-2d79-636e-dd87" includeChildSelections="false"/></constraints></categoryLink>
+        <categoryLink name="Anti-tank team" hidden="false" id="41bc-ea94-e453-f59d" targetId="8449-e967-55fd-268c">
+          <constraints>
+            <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="126f-2d79-636e-dd87" includeChildSelections="false"/>
+          </constraints>
+        </categoryLink>
         <categoryLink name="Transport" hidden="false" id="eb17-b80d-c794-b33a" targetId="69e4-2680-deab-5d7b">
           <constraints>
             <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="d8bc-c470-b156-6ad8"/>
@@ -766,7 +794,12 @@
                 <repeat value="1" repeats="1" field="selections" scope="force" childId="69e4-2680-deab-5d7b" shared="true" roundUp="false" includeChildSelections="false"/>
               </repeats>
             </modifier>
-          <modifier type="decrement" value="1" field="44f0-99af-7eff-35ef"><repeats><repeat value="1" repeats="1" field="selections" scope="force" childId="5ac8-4fe1-d401-cc83" shared="true" roundUp="false" includeChildSelections="false"/></repeats></modifier></modifiers>
+            <modifier type="decrement" value="1" field="44f0-99af-7eff-35ef">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="force" childId="5ac8-4fe1-d401-cc83" shared="true" roundUp="false" includeChildSelections="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
         </categoryLink>
       </categoryLinks>
     </forceEntry>
@@ -2702,11 +2735,15 @@ Anti-Tank Gun</characteristic>
           </conditions>
         </modifier>
         <modifier type="prepend" value="1" field="name">
-          <conditionGroups><conditionGroup type="and"><conditions>
-            <condition type="equalTo" value="1" field="selections" scope="roster" childId="2d5e-e776-1751-6750" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          <condition type="equalTo" value="0" field="selections" scope="roster" childId="96bd-19dd-177d-12e1" shared="true" includeChildSelections="true" includeChildForces="true"/>
-          </conditions>
-        </conditionGroup></conditionGroups></modifier>
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition type="equalTo" value="1" field="selections" scope="roster" childId="2d5e-e776-1751-6750" shared="true" includeChildSelections="true" includeChildForces="true"/>
+                <condition type="equalTo" value="0" field="selections" scope="roster" childId="96bd-19dd-177d-12e1" shared="true" includeChildSelections="true" includeChildForces="true"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
       </modifiers>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Dice" hidden="false" id="5550-8ab2-9087-d606">
@@ -2721,7 +2758,7 @@ Anti-Tank Gun</characteristic>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="2d5e-e776-1751-6750" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
             </modifier>
-          <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
+            <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="96bd-19dd-177d-12e1" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
@@ -2731,7 +2768,7 @@ Anti-Tank Gun</characteristic>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="96bd-19dd-177d-12e1" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
             </modifier>
-          <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
+            <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="3a2c-bf99-bc80-4ece" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
@@ -2741,7 +2778,7 @@ Anti-Tank Gun</characteristic>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="3a2c-bf99-bc80-4ece" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
             </modifier>
-          <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
+            <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="6dee-33a9-28b4-2494" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
@@ -2759,5 +2796,27 @@ Anti-Tank Gun</characteristic>
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
-  <selectionEntry type="upgrade" import="true" name="Recce (Recce Platoon Transport)" hidden="true" id="fafb-e43e-3550-4444"><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><modifiers><modifier type="append" value="Recce" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/><modifier type="set" value="false" field="hidden"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="42b9-e433-7ebc-6d66" shared="true"/></conditions></modifier><modifier type="set" value="1" field="dbf8-445f-257e-c30b"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="42b9-e433-7ebc-6d66" shared="true"/></conditions></modifier></modifiers><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="82ed-43d6-4b4b-0cef" includeChildSelections="false"/><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="dbf8-445f-257e-c30b" includeChildSelections="false" automatic="true"/></constraints></selectionEntry></sharedSelectionEntries>
+    <selectionEntry type="upgrade" import="true" name="Recce (Recce Platoon Transport)" hidden="true" id="fafb-e43e-3550-4444">
+      <costs>
+        <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/>
+      </costs>
+      <modifiers>
+        <modifier type="append" value="Recce" field="8ac4-7bd2-d1de-db27" scope="root-entry" affects="self.entries.recursive.profiles.Vehicle" join=", "/>
+        <modifier type="set" value="false" field="hidden">
+          <conditions>
+            <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="42b9-e433-7ebc-6d66" shared="true"/>
+          </conditions>
+        </modifier>
+        <modifier type="set" value="1" field="dbf8-445f-257e-c30b">
+          <conditions>
+            <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="42b9-e433-7ebc-6d66" shared="true"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="82ed-43d6-4b4b-0cef" includeChildSelections="false"/>
+        <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="dbf8-445f-257e-c30b" includeChildSelections="false" automatic="true"/>
+      </constraints>
+    </selectionEntry>
+  </sharedSelectionEntries>
 </gameSystem>

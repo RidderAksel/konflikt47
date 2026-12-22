@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="8953-4ec7-8a0f-b46c" name="USA" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="8953-4ec7-8a0f-b46c" name="USA" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="2367-9a00-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="2367-9a00-pubN65638" name="Konflikt 47: Defiance"/>
@@ -5277,8 +5277,7 @@
         <infoLink name="Tough as Nails" id="de6d-4b4e-d72e-db1d" hidden="false" type="rule" targetId="7dd0-ae53-e967-1c10"/>
         <infoLink name="Death From Above" id="5931-d797-a5f1-84a7" hidden="false" type="rule" targetId="1ba6-00f1-3a6b-9fb7"/>
         <infoLink name="Tesla&apos;s Gift" id="0ee0-5417-81e7-0807" hidden="false" type="rule" targetId="c37f-2580-f11a-c704"/>
-        <infoLink name="Firefly Platoon" id="fae8-a6a2-2e7d-a48f" hidden="false" type="rule" targetId="4506-1581-d4cf-719c"/>
-      <infoLink name="In the Nick of Time" id="d636-1e05-1a6a-08fa" hidden="false" type="rule" targetId="bd3f-db1e-0cf4-30e5"/><infoLink name="Lone Wanderer" id="13e6-3a23-023a-230d" hidden="false" type="rule" targetId="71ec-a6b9-2846-ca24"/></infoLinks>
+        <infoLink name="In the Nick of Time" id="d636-1e05-1a6a-08fa" hidden="false" type="rule" targetId="bd3f-db1e-0cf4-30e5"/><infoLink name="Lone Wanderer" id="13e6-3a23-023a-230d" hidden="false" type="rule" targetId="71ec-a6b9-2846-ca24"/></infoLinks>
     </selectionEntry>
   <selectionEntry type="unit" import="true" name="&apos;B for Bertie&apos; – Automated Infantry Hero" hidden="false" id="65c2-74c1-4186-4980">
       <categoryLinks>
@@ -5336,7 +5335,8 @@
         <modifier type="append" value="Luck (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         </modifiers>
     </selectionEntry>
-    </selectionEntries>
+    <selectionEntry type="upgrade" import="true" name="Firefly Platoon Rules Reference" hidden="true" id="6c86-6186-1671-5587"><categoryLinks><categoryLink name="0. Platoon Rules" hidden="false" id="0217-d180-0e3b-6321" targetId="285b-0351-4b1c-9906" primary="true"/></categoryLinks><infoLinks><infoLink name="Firefly Platoon" id="fae8-a6a2-2e7d-a48f" hidden="false" type="rule" targetId="4506-1581-d4cf-719c"/>
+      </infoLinks><modifiers><modifier type="set" value="false" field="hidden"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="34e2-09f6-815f-b37c" shared="true"/></conditions></modifier></modifiers><constraints><constraint type="min" value="1" field="selections" scope="force" shared="true" id="ac22-9c81-81d3-3a73" includeChildSelections="true" automatic="true"/><constraint type="max" value="1" field="selections" scope="force" shared="true" id="906a-41e1-196a-9c00" includeChildSelections="true" automatic="true"/></constraints></selectionEntry></selectionEntries>
   <sharedProfiles>
     <profile name="Tesla Gauntlet" typeId="66fc-f9ed-9d18-2f1d" typeName="Weapon" hidden="false" id="317e-6231-2b5a-9916">
       <characteristics>
@@ -6247,7 +6247,7 @@
   <forceEntries>
     <forceEntry name="Firefly Platoon" id="34e2-09f6-815f-b37c" hidden="false" sortIndex="2">
       <categoryLinks>
-        <categoryLink name="Firefly Commander" hidden="false" id="246c-74cc-0e01-5080" targetId="7914-9802-2882-edb2">
+        <categoryLink name="0. Platoon Rules" hidden="false" id="2fc5-d42f-1876-79af" targetId="285b-0351-4b1c-9906"/><categoryLink name="Firefly Commander" hidden="false" id="246c-74cc-0e01-5080" targetId="7914-9802-2882-edb2">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5731-6bc3-5c3a-d2a8"/>
             <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="a828-d83d-83b8-bb6b"/>

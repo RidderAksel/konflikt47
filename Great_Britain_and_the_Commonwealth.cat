@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="24a5-18e9-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="24a5-18e9-pubN65619" name="Konflikt 47: Defiance"/>
@@ -8,7 +8,7 @@
   <forceEntries>
     <forceEntry name="Automated Infantry Platoon" id="4855-ceb8-c64a-b359" hidden="false" sortIndex="2">
       <categoryLinks>
-        <categoryLink name="Mk IIC Automated Director" hidden="false" id="d7ca-4093-42d2-d10c" targetId="486b-ae15-9b06-ea72">
+        <categoryLink name="0. Platoon Rules" hidden="false" id="7e3b-70a4-1a71-053a" targetId="285b-0351-4b1c-9906"/><categoryLink name="Mk IIC Automated Director" hidden="false" id="d7ca-4093-42d2-d10c" targetId="486b-ae15-9b06-ea72">
           <constraints>
             <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6c3f-99b8-3fb8-383d"/>
             <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f628-f25b-c44b-5cf9"/>
@@ -8476,7 +8476,7 @@
         <infoLink name="Friend?" id="3f1e-6a7e-526d-53fb" hidden="false" type="rule" targetId="eee1-9423-3e7d-c87a"/>
         <infoLink name="In the Nick of Time" id="6136-d8b9-e8dc-0e80" hidden="false" type="rule" targetId="712a-67ce-551f-a263"/>
         <infoLink name="Lone Wanderer" id="3983-bd86-eacb-7f5c" hidden="false" type="rule" targetId="68eb-8d9d-3baa-9f9b"/>
-      <infoLink name="Automated Infantry Platoon" id="d6a8-1f22-770c-48e7" hidden="false" type="rule" targetId="7fa5-2f32-5656-dbb2"/></infoLinks>
+      </infoLinks>
       <constraints>
         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="78e6-61dc-af5d-c86b" includeChildSelections="false"/>
       </constraints>
@@ -8586,7 +8586,7 @@
         </selectionEntryGroup>
       </selectionEntryGroups>
     </selectionEntry>
-  </selectionEntries>
+  <selectionEntry type="upgrade" import="true" name="Automated Infantry Platoon Rules Reference" hidden="true" id="e54b-c898-ce8b-3bee"><categoryLinks><categoryLink name="0. Platoon Rules" hidden="false" id="9c79-bd79-1172-217d" targetId="285b-0351-4b1c-9906" primary="true"/></categoryLinks><infoLinks><infoLink name="Automated Infantry Platoon" id="d6a8-1f22-770c-48e7" hidden="false" type="rule" targetId="7fa5-2f32-5656-dbb2"/></infoLinks><modifiers><modifier type="set" value="false" field="hidden"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="4855-ceb8-c64a-b359" shared="true"/></conditions></modifier></modifiers><constraints><constraint type="min" value="1" field="selections" scope="force" shared="true" id="f191-8ca4-8257-c56d" includeChildSelections="true" automatic="true"/><constraint type="max" value="1" field="selections" scope="force" shared="true" id="c60a-40dd-a31d-82cd" includeChildSelections="true" automatic="true"/></constraints></selectionEntry></selectionEntries>
   <sharedProfiles>
     <profile name="Bedford QLT Troop Transport" typeId="e180-cf0a-f92e-eba2" typeName="Vehicle" hidden="false" id="73d6-e134-fa5f-5c8a">
       <characteristics>

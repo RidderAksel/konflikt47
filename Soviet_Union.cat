@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="40d1-39b1-1edb-3358" name="Soviet Bloc" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="40d1-39b1-1edb-3358" name="Soviet Bloc" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="7" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="85fb-de5c-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="85fb-de5c-pubN65619" name="Konflikt 47: Defiance"/>
