@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="5" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="6" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <publications>
     <publication id="9a47-ac76-pubN65784" name="Soviet Bloc  List PDF" shortName="Rulebook"/>
     <publication id="5959-2202-86cc-49f3" name="British Commonwealth List PDF" shortName="Rulebook"/>
@@ -140,7 +140,7 @@
     <categoryEntry name="Ghost Infiltration Platoon: Onryo Assault Walkers" id="283a-bf2e-58d9-c03d" hidden="false"/>
     <categoryEntry name="Ghost Infiltration Platoon: Shadow Warrior Squads" id="d761-9fca-785b-acb8" hidden="false"/>
     <categoryEntry name="Ghost Infiltration Platoon: Kimura Tadaaki" id="fd92-511b-f58f-82cc" hidden="false"/>
-  <categoryEntry name="Commissar" id="51b6-c0cb-168c-5001" hidden="false"/><categoryEntry name="Inspirational Officer" id="9d9a-5159-d3d2-a0c6" hidden="false"/><categoryEntry name="Fast or Flight" id="5ac8-4fe1-d401-cc83" hidden="false"/></categoryEntries>
+  <categoryEntry name="Commissar" id="51b6-c0cb-168c-5001" hidden="false"/><categoryEntry name="Inspirational Officer" id="9d9a-5159-d3d2-a0c6" hidden="false"/><categoryEntry name="Fast or Flight" id="5ac8-4fe1-d401-cc83" hidden="false"/><categoryEntry name="0. Rift: 2nd Die" id="96bd-19dd-177d-12e1" hidden="false"/><categoryEntry name="0. Rift: 3rd Die" id="3a2c-bf99-bc80-4ece" hidden="false"/><categoryEntry name="0. Rift: 4th Die" id="6dee-33a9-28b4-2494" hidden="false"/></categoryEntries>
   <forceEntries>
     <forceEntry name="Headquarters" id="6ff6-cf05-c498-26ac" hidden="false" sortIndex="9">
       <categoryLinks>
@@ -2702,10 +2702,11 @@ Anti-Tank Gun</characteristic>
           </conditions>
         </modifier>
         <modifier type="prepend" value="1" field="name">
-          <conditions>
+          <conditionGroups><conditionGroup type="and"><conditions>
             <condition type="equalTo" value="1" field="selections" scope="roster" childId="2d5e-e776-1751-6750" shared="true" includeChildSelections="true" includeChildForces="true"/>
+          <condition type="equalTo" value="0" field="selections" scope="roster" childId="96bd-19dd-177d-12e1" shared="true" includeChildSelections="true" includeChildForces="true"/>
           </conditions>
-        </modifier>
+        </conditionGroup></conditionGroups></modifier>
       </modifiers>
       <selectionEntries>
         <selectionEntry type="model" import="true" name="Dice" hidden="false" id="5550-8ab2-9087-d606">
@@ -2718,6 +2719,36 @@ Anti-Tank Gun</characteristic>
             <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-max">
               <repeats>
                 <repeat value="1" repeats="1" field="selections" scope="roster" childId="2d5e-e776-1751-6750" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+              </repeats>
+            </modifier>
+          <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="roster" childId="96bd-19dd-177d-12e1" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+              </repeats>
+            </modifier>
+            <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-max">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="roster" childId="96bd-19dd-177d-12e1" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+              </repeats>
+            </modifier>
+          <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="roster" childId="3a2c-bf99-bc80-4ece" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+              </repeats>
+            </modifier>
+            <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-max">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="roster" childId="3a2c-bf99-bc80-4ece" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+              </repeats>
+            </modifier>
+          <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-min">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="roster" childId="6dee-33a9-28b4-2494" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
+              </repeats>
+            </modifier>
+            <modifier type="increment" value="1" field="cbf3-07c2-3cb5-55f5-max">
+              <repeats>
+                <repeat value="1" repeats="1" field="selections" scope="roster" childId="6dee-33a9-28b4-2494" shared="true" roundUp="false" includeChildSelections="true" includeChildForces="true"/>
               </repeats>
             </modifier>
           </modifiers>

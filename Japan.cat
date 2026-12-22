@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="1f74-9131-1230-8eed" name="Empire of Japan" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="5" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="1f74-9131-1230-8eed" name="Empire of Japan" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="0f33-eaeb-pubN65551" name="Konflikt 47: Resurgence"/>
     <publication id="0f33-eaeb-pubN65636" name="Konflikt 47: Defiance"/>
@@ -723,12 +723,7 @@
                   <constraints><constraint type="max" value="3" field="selections" scope="parent" shared="true" id="0f4d-e3b5-8e2e-2164"/></constraints><modifiers/>
                 <costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="2"/></costs></selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Officer Upgrades" hidden="false" id="ad6b-0d15-0e90-44af"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="86a0-f291-c022-1897"/></constraints><selectionEntryGroups><selectionEntryGroup name="Hero Point (max 1)" id="08ed-db1c-7d4a-0df2" hidden="false"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e4e2-9fc1-4489-25b2" includeChildSelections="true"/></constraints><selectionEntries><selectionEntry type="upgrade" import="true" name="1 Point of Guts" hidden="false" id="1b96-d172-52e5-4187"><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/></costs><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="23e3-fa05-7add-9526" includeChildSelections="false" automatic="true"/></constraints><rules><rule name="1 Point of Guts" id="9730-443f-582b-749e" hidden="false"/></rules></selectionEntry><selectionEntry type="upgrade" import="true" name="1 Point of Luck" hidden="false" id="bb73-5a70-6d13-d220"><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/></costs><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e703-1eda-e104-9d7c" includeChildSelections="false" automatic="true"/></constraints><rules><rule name="1 Point of Luck" id="3e7d-4db0-af96-6482" hidden="false"/></rules></selectionEntry></selectionEntries></selectionEntryGroup></selectionEntryGroups></selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="7bfa-6226-8136-8ae0">
-                  <categoryLinks><categoryLink targetId="2d5e-e776-1751-6750" id="1abf-12b1-d455-8e3b" primary="true" name="0. Rift "/></categoryLinks>
-                  <modifiers><modifier type="increment" value="1" field="d170-988e-05e6-3c42"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="8ef0-c58d-02cc-4323" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="increment" value="1" field="beb1-a0a8-b04e-2c43"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="8ef0-c58d-02cc-4323" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
-                  <constraints><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="d170-988e-05e6-3c42" includeChildSelections="false" automatic="true"/><constraint type="max" value="0" field="selections" scope="parent" shared="true" id="beb1-a0a8-b04e-2c43" includeChildSelections="false" automatic="true"/></constraints>
-                </selectionEntry>
-              </selectionEntries>
+                </selectionEntries>
               <costs>
                 <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="56"/>
               </costs>
@@ -750,7 +745,7 @@
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="961c-2686-6088-bacd" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
-      </modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="8ef0-c58d-02cc-4323" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Medic" hidden="false" id="8212-2042-6fe0-47a2">
       <categoryLinks>
@@ -1894,17 +1889,8 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="e86a-97c3-01e4-0d2d">
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapons" id="4efa-2e87-3c0b-2e24" hidden="false" sortIndex="2">
-                  <selectionEntries>
-                  <selectionEntry type="upgrade" import="true" name="Type 10 Shiboru Rifle" hidden="false" id="0ce3-8587-de77-e7d0" sortIndex="1" defaultAmount="5">
-                    <infoLinks>
-                      <infoLink name="Type 10 Shiboru Rifle" id="cf5e-e697-6b40-53a3" hidden="false" type="profile" targetId="7f78-87f0-93ca-87f1"><modifiers><modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="fe71-4daa-d79a-bd0b" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers></infoLink>
-                    <infoLink name="SMG" id="88c1-8725-46df-0878" hidden="true" type="profile" targetId="9caa-eb04-9ecd-1ad3"><modifiers><modifier type="set" value="SMG and Combat Blade (+1 Pen at Close Quarters)" field="name"/><modifier type="set" value="false" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="fe71-4daa-d79a-bd0b" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers></infoLink></infoLinks>
-                  <modifiers><modifier type="set" value="SMG and Combat Blade" field="name"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="fe71-4daa-d79a-bd0b" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers></selectionEntry>
-                  </selectionEntries>
-                  <modifiers><modifier type="increment" value="1" field="ac57-5aa5-3ede-b0d9"><repeats><repeat value="1" repeats="1" field="selections" scope="root-entry" childId="model" shared="true" roundUp="false" includeChildForces="false" includeChildSelections="true"/></repeats></modifier><modifier type="increment" value="1" field="a4ed-ee81-6ec6-a8b9"><repeats><repeat value="1" repeats="1" field="selections" scope="root-entry" childId="model" shared="true" roundUp="false" includeChildForces="false" includeChildSelections="true"/></repeats></modifier></modifiers>
-                  <constraints><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="ac57-5aa5-3ede-b0d9" includeChildSelections="false" automatic="true"/><constraint type="max" value="0" field="selections" scope="parent" shared="true" id="a4ed-ee81-6ec6-a8b9" includeChildSelections="false" automatic="true"/></constraints>
-                </selectionEntryGroup>
+                <selectionEntryGroup name="Weapons" id="4efa-2e87-3c0b-2e24" hidden="false" sortIndex="2" defaultSelectionEntryId="9079-77a7-6e9a-50ae">
+                  <selectionEntries><selectionEntry type="upgrade" import="true" name="Type 10 Shiboru Rifles" hidden="false" id="9079-77a7-6e9a-50ae" sortIndex="1"><infoLinks><infoLink name="Type 10 Shiboru Rifle" id="d6e5-8e0b-7a4f-4857" hidden="false" type="profile" targetId="7f78-87f0-93ca-87f1"/></infoLinks></selectionEntry><selectionEntry type="upgrade" import="true" name="SMGs and Combat Blades" hidden="false" id="8aa7-2586-20cf-d220" sortIndex="2"><infoLinks><infoLink name="SMG" id="731d-190a-160d-6bfa" hidden="false" type="profile" targetId="9caa-eb04-9ecd-1ad3"><modifiers><modifier type="set" value="SMG and Combat Blade (+1 Pen at Close Quarters)" field="name"/></modifiers></infoLink></infoLinks><modifiers><modifier type="increment" value="-2" field="d66a-aa5a-74b9-e93a"><repeats><repeat value="1" repeats="1" field="selections" scope="root-entry" childId="model" shared="true" roundUp="false" includeChildForces="false" includeChildSelections="true"/></repeats></modifier></modifiers></selectionEntry></selectionEntries><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="52e1-9dcf-04e3-7ef6" includeChildSelections="false"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b8a1-8b1b-d625-8ce2" includeChildSelections="false"/></constraints></selectionEntryGroup>
               </selectionEntryGroups>
               <selectionEntries>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="7536-29ea-9da6-bd33" sortIndex="1">
@@ -1931,12 +1917,7 @@
                 <selectionEntry type="upgrade" import="true" name="Engineers" hidden="false" id="5868-9600-f6ef-e641">
                   <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ae71-5516-df01-68b6"/><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="fd9c-c4e4-162d-8c25"/></constraints><modifiers><modifier type="increment" value="1" field="d66a-aa5a-74b9-e93a"><repeats><repeat value="1" repeats="1" field="selections" scope="root-entry" childId="model" shared="true" roundUp="false" includeChildForces="false" includeChildSelections="true"/></repeats></modifier><modifier type="append" value="Engineers" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/><modifier type="set" value="1" field="fd9c-c4e4-162d-8c25"><conditions><condition type="atLeast" value="1" field="selections" scope="force" childId="ae53-bf3a-de61-3e16" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="04e4-652a-cbb1-5bde">
-                  <categoryLinks><categoryLink targetId="2d5e-e776-1751-6750" id="1f3b-f1a7-b831-1816" primary="true" name="0. Rift "/></categoryLinks>
-                  <modifiers><modifier type="increment" value="1" field="9cda-d382-da5a-4bab"><conditionGroups><conditionGroup type="or"><conditions><condition type="lessThan" value="1" field="selections" scope="root-entry" childId="fe71-4daa-d79a-bd0b" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="increment" value="1" field="14ca-0eb2-dfcf-80bc"><conditionGroups><conditionGroup type="or"><conditions><condition type="lessThan" value="1" field="selections" scope="root-entry" childId="fe71-4daa-d79a-bd0b" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
-                  <constraints><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="9cda-d382-da5a-4bab" includeChildSelections="false" automatic="true"/><constraint type="max" value="0" field="selections" scope="parent" shared="true" id="14ca-0eb2-dfcf-80bc" includeChildSelections="false" automatic="true"/></constraints>
-                </selectionEntry>
-              <selectionEntry type="upgrade" import="true" name="Combat Blade for the NCO (+1 Pen at Close Quarters)" hidden="false" id="e1ce-50f6-bb23-1ca5"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="78ad-de40-8faa-5904" includeChildSelections="false"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="2"/></costs><modifiers><modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="fe71-4daa-d79a-bd0b" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers></selectionEntry><selectionEntry type="upgrade" import="true" name="Replace all Type 10 Shiboru Rifles with SMGs and Combat Blades" hidden="false" id="fe71-4daa-d79a-bd0b"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b03c-8a18-6f60-dcea" includeChildSelections="false"/></constraints><modifiers><modifier type="increment" value="-2" field="d66a-aa5a-74b9-e93a"><repeats><repeat value="1" repeats="1" field="selections" scope="root-entry" childId="model" shared="true" roundUp="false" includeChildForces="false" includeChildSelections="true"/></repeats></modifier></modifiers></selectionEntry></selectionEntries>
+                <selectionEntry type="upgrade" import="true" name="Combat Blade for the NCO (+1 Pen at Close Quarters)" hidden="false" id="e1ce-50f6-bb23-1ca5"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="78ad-de40-8faa-5904" includeChildSelections="false"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="2"/></costs><modifiers><modifier type="set" value="true" field="hidden"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="8aa7-2586-20cf-d220" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers></selectionEntry></selectionEntries>
               <costs>
                 <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="30"/>
               </costs>
@@ -1958,7 +1939,7 @@
         <modifier type="append" value="Horror" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="set-primary" value="958f-38c5-26d5-1dbb" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
-      </modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="9079-77a7-6e9a-50ae" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Shadow Warrior Squad" hidden="false" id="7779-5763-5e26-7306">
       <categoryLinks>
@@ -3095,13 +3076,6 @@
                   </selectionEntries>
                 </selectionEntryGroup>
               </selectionEntryGroups>
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="3e3e-5791-7f39-fa1e">
-                  <categoryLinks><categoryLink targetId="2d5e-e776-1751-6750" id="be9d-97cd-6079-8b8a" primary="true" name="0. Rift "/></categoryLinks>
-                  <modifiers><modifier type="increment" value="1" field="9f1f-a0fd-6a43-b477"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="e8fa-608d-622e-fc43" shared="true" includeChildSelections="true"/><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="93cf-ea63-b6ea-0db1" shared="true" includeChildSelections="true"/><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="4456-5363-c6ec-30e4" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="increment" value="1" field="3c8a-7043-dbe9-5d0a"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="e8fa-608d-622e-fc43" shared="true" includeChildSelections="true"/><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="93cf-ea63-b6ea-0db1" shared="true" includeChildSelections="true"/><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="4456-5363-c6ec-30e4" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
-                  <constraints><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="9f1f-a0fd-6a43-b477" includeChildSelections="false" automatic="true"/><constraint type="max" value="0" field="selections" scope="parent" shared="true" id="3c8a-7043-dbe9-5d0a" includeChildSelections="false" automatic="true"/></constraints>
-                </selectionEntry>
-              </selectionEntries>
               <costs>
                 <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="258"/>
               </costs>
@@ -3123,7 +3097,7 @@
         <modifier type="set-primary" value="8988-51ea-b583-df1f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="08af-31c9-12d0-ab70" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="9fee-9004-e1a7-f05f" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="7c51-6eb1-096a-bc9f" shared="true" includeChildSelections="true"/></conditions></modifier>
         <modifier type="set-primary" value="283a-bf2e-58d9-c03d" field="category"><conditions><condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="b75d-1f86-fc3f-4960" shared="true" includeChildSelections="true"/></conditions></modifier>
-      </modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="e8fa-608d-622e-fc43" shared="true" includeChildSelections="true"/><condition type="atLeast" value="1" field="selections" scope="self" childId="93cf-ea63-b6ea-0db1" shared="true" includeChildSelections="true"/><condition type="atLeast" value="1" field="selections" scope="self" childId="4456-5363-c6ec-30e4" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Type 97-Kai Shiboru Chi-Ha Light Tank" hidden="false" id="56fb-cf17-8089-88ba">
       <categoryLinks>
@@ -3542,7 +3516,7 @@
         <categoryLink name="Infantry" hidden="false" id="13f2-d13e-d06d-1b35" targetId="2ed4-6e7d-f2ed-c854" primary="false"/>
         <categoryLink name="0. Rift " hidden="false" id="9646-2910-f26d-40e4" targetId="2d5e-e776-1751-6750" primary="false"/>
         <categoryLink name="Ghost Infiltration Platoon: Kimura Tadaaki" hidden="false" id="6390-59b8-068c-e2e6" targetId="fd92-511b-f58f-82cc" primary="false"/>
-      <categoryLink name="Fast or Flight" hidden="false" id="4eb2-b499-f25d-cd92" targetId="5ac8-4fe1-d401-cc83" primary="false"/></categoryLinks>
+      <categoryLink name="Fast or Flight" hidden="false" id="4eb2-b499-f25d-cd92" targetId="5ac8-4fe1-d401-cc83" primary="false"/><categoryLink name="0. Rift: 2nd Die" hidden="false" id="985d-556a-e085-172b" targetId="96bd-19dd-177d-12e1" primary="false"/><categoryLink name="0. Rift: 3rd Die" hidden="false" id="a3b2-1917-73d9-19ed" targetId="3a2c-bf99-bc80-4ece" primary="false"/><categoryLink name="0. Rift: 4th Die" hidden="false" id="a687-bbbe-13ba-39ac" targetId="6dee-33a9-28b4-2494" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="096e-4d36-36fd-2dbf" hidden="false">
           <selectionEntries>
@@ -3585,35 +3559,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="c7e7-5972-2ece-698f">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="f2e9-8511-b332-2a14" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1253-320d-099e-33dd" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="66a0-d3e1-1b9f-296a" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="67f7-8156-e550-5429">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="ff13-3209-527a-4d5f" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b8c1-894c-542d-7ac4" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0497-30a0-c1b7-1927" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="ae2f-1271-48e5-87a2">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="a3fb-11d7-0f95-c521" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="340b-536f-c6c1-a7b6" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7dc4-b56b-522b-4280" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Deadly (3)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="ef61-9e99-f070-c60b" name="Axis" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="5" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="ef61-9e99-f070-c60b" name="Axis" revision="7" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <rules>
     <rule id="a708-41da-60fe-c1b0" name="Buzz Saw" publicationId="9a47-ac76-pubN65784" page="127" hidden="false">
       <description>Axis Light and Medium Machine Guns fire one extra Shot. For Vehicle-mounted Machine Guns, first half the number of Shots before adding the extra one.</description>
@@ -1493,7 +1493,7 @@
       <categoryLinks>
         <categoryLink name="Seconded Hero Unit" hidden="false" id="b830-93dc-d4ae-6308" targetId="3fa8-2b18-d363-62c4" primary="true"/>
         <categoryLink name="0. Rift " hidden="false" id="25a0-a5b2-2967-0925" targetId="2d5e-e776-1751-6750" primary="false"/>
-      <categoryLink name="Company Commander" hidden="false" id="451e-136e-7cbe-0f73" targetId="35b8-ba8c-8c8d-ed43" primary="false"/></categoryLinks>
+      <categoryLink name="Company Commander" hidden="false" id="451e-136e-7cbe-0f73" targetId="35b8-ba8c-8c8d-ed43" primary="false"/><categoryLink name="0. Rift: 2nd Die" hidden="false" id="e24d-9cd2-d300-db3f" targetId="96bd-19dd-177d-12e1" primary="false"/><categoryLink name="0. Rift: 3rd Die" hidden="false" id="b548-6b89-0bc3-8155" targetId="3a2c-bf99-bc80-4ece" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="7dac-49fa-59e2-3a8c" hidden="false">
           <selectionEntries>
@@ -1572,26 +1572,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="56fb-157d-f626-67a1">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="8245-ef96-7c71-8575" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b72d-a851-e4e9-3239" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ad7c-3159-c7c0-736f" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="db97-5fbc-bd32-444d">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="1680-6680-37b6-149a" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4816-36ca-e699-a400" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e7a2-1edc-7602-424f" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Advanced Body Armour" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Deadly (3) (Gross only)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -1606,7 +1586,7 @@
         <categoryLink name="Infantry" hidden="false" id="0131-e786-c714-365b" targetId="2ed4-6e7d-f2ed-c854" primary="false"/>
         <categoryLink name="0. Rift " hidden="false" id="dde9-7897-7afc-9e10" targetId="2d5e-e776-1751-6750" primary="false"/>
         <categoryLink name="Totenrotte Platoon: Totenrotte Commander" hidden="false" id="9baa-cd51-b757-06ef" targetId="8aa7-596a-f0e0-7121" primary="false"/>
-      </categoryLinks>
+      <categoryLink name="0. Rift: 2nd Die" hidden="false" id="096e-84a6-53f0-a558" targetId="96bd-19dd-177d-12e1" primary="false"/><categoryLink name="0. Rift: 3rd Die" hidden="false" id="d0b9-1f56-4332-8456" targetId="3a2c-bf99-bc80-4ece" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="48d2-49ea-eaea-8bdb" hidden="false">
           <selectionEntries>
@@ -1661,26 +1641,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="e224-743c-5d86-528f">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="3e00-ee25-5af3-431b" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1db7-950d-da97-20bf" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="66ad-6c76-1878-5489" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="b609-cd43-0918-c312">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="a522-49bc-2c26-065a" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="94ab-c3ca-3a28-f956" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="68a9-9ff9-38d8-cc49" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Bulky - may not be mounted in a Transport" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Deadly (2) (Erntemann only)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="8953-4ec7-8a0f-b46c" name="USA" revision="5" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="5" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="8953-4ec7-8a0f-b46c" name="USA" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="2367-9a00-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="2367-9a00-pubN65638" name="Konflikt 47: Defiance"/>
@@ -1478,7 +1478,7 @@
       <categoryLinks>
         <categoryLink name="Seconded Hero Unit" hidden="false" id="4b6c-d920-ca21-e9be" targetId="3fa8-2b18-d363-62c4" primary="true"/>
         <categoryLink name="0. Rift " hidden="false" id="c30d-5ff5-9583-75b6" targetId="2d5e-e776-1751-6750" primary="false"/>
-      <categoryLink name="Company Commander" hidden="false" id="f425-42eb-cd62-9084" targetId="35b8-ba8c-8c8d-ed43" primary="false"/></categoryLinks>
+      <categoryLink name="Company Commander" hidden="false" id="f425-42eb-cd62-9084" targetId="35b8-ba8c-8c8d-ed43" primary="false"/><categoryLink name="0. Rift: 2nd Die" hidden="false" id="e325-69b7-6d83-a8b5" targetId="96bd-19dd-177d-12e1" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="9ed8-264b-5dd3-0c50" hidden="false">
           <selectionEntries>
@@ -1523,17 +1523,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="420a-44ff-1ab2-af4c">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="3e37-3c21-bf58-4390" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="879d-3cef-e6e5-7e55" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6379-3e12-d9ac-2aac" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -1546,7 +1535,7 @@
         <categoryLink name="Infantry" hidden="false" id="a8c0-79a9-a29e-ee22" targetId="2ed4-6e7d-f2ed-c854" primary="false"/>
         <categoryLink name="0. Rift " hidden="false" id="e0bf-d258-c8cf-9215" targetId="2d5e-e776-1751-6750" primary="false"/>
         <categoryLink name="Firefly Platoon: Firefly Commander" hidden="false" id="4028-4213-3d15-4e5a" targetId="7914-9802-2882-edb2" primary="false"/>
-      <categoryLink name="Fast or Flight" hidden="false" id="2b87-a76b-ed36-78d4" targetId="5ac8-4fe1-d401-cc83" primary="false"/></categoryLinks>
+      <categoryLink name="Fast or Flight" hidden="false" id="2b87-a76b-ed36-78d4" targetId="5ac8-4fe1-d401-cc83" primary="false"/><categoryLink name="0. Rift: 2nd Die" hidden="false" id="1f4c-2ce2-db18-1085" targetId="96bd-19dd-177d-12e1" primary="false"/><categoryLink name="0. Rift: 3rd Die" hidden="false" id="188a-b888-5c6e-51ef" targetId="3a2c-bf99-bc80-4ece" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="7c0b-9d55-a045-a76c" hidden="false">
           <selectionEntries>
@@ -1590,26 +1579,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="7a20-9c39-8702-ef7c">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="8d44-556b-9a1a-58a2" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="34b8-d31b-12f7-5cfe" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a800-28dd-12d1-737a" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="838e-9360-fde2-9575">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="a61f-7e3e-8dd3-ec9c" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="13e0-fa9c-ac88-0fa6" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="46b7-7c86-f1d3-7afd" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Flight" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -1623,7 +1592,7 @@
         <categoryLink name="Seconded Hero Unit" hidden="false" id="dc08-6502-abb5-3855" targetId="3fa8-2b18-d363-62c4" primary="true"/>
         <categoryLink name="Infantry" hidden="false" id="99e8-3bfd-c594-4883" targetId="2ed4-6e7d-f2ed-c854" primary="false"/>
         <categoryLink name="0. Rift " hidden="false" id="e116-c6b4-d57b-a821" targetId="2d5e-e776-1751-6750" primary="false"/>
-      </categoryLinks>
+      <categoryLink name="0. Rift: 2nd Die" hidden="false" id="4499-db94-66ec-50eb" targetId="96bd-19dd-177d-12e1" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="e91c-ede5-4383-1f0e" hidden="false">
           <selectionEntries>
@@ -1666,17 +1635,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="f6d0-851c-3256-27e4">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="9393-49f9-f6f2-7542" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="4078-7f46-baa3-7041" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="26d0-5086-3f22-2b33" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Fieldcraft" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Independent - may never be assigned an Order by Snap to Action!, no Morale bonus for a nearby Officer" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -1690,7 +1648,7 @@
         <categoryLink name="Seconded Hero Unit" hidden="false" id="73f8-ef76-5821-bc25" targetId="3fa8-2b18-d363-62c4" primary="true"/>
         <categoryLink name="Infantry" hidden="false" id="d473-688d-af2e-d989" targetId="2ed4-6e7d-f2ed-c854" primary="false"/>
         <categoryLink name="0. Rift " hidden="false" id="ed2b-6c9d-f3ad-26d2" targetId="2d5e-e776-1751-6750" primary="false"/>
-      <categoryLink name="Fast or Flight" hidden="false" id="e22b-aa17-84f9-ac52" targetId="5ac8-4fe1-d401-cc83" primary="false"/></categoryLinks>
+      <categoryLink name="Fast or Flight" hidden="false" id="e22b-aa17-84f9-ac52" targetId="5ac8-4fe1-d401-cc83" primary="false"/><categoryLink name="0. Rift: 2nd Die" hidden="false" id="8c8a-574d-4623-7bf8" targetId="96bd-19dd-177d-12e1" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="1d13-7d29-38ba-70ac" hidden="false">
           <selectionEntries>
@@ -1757,17 +1715,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="0691-d216-8f07-f239">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="8b27-23d3-8d71-8142" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="6185-9962-a694-73c0" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7092-4bb8-42d4-6ef8" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -2467,12 +2414,7 @@
                     <infoLink name="Paragon Close Combat Weapon" id="1fcd-efe3-1b9e-22ef" hidden="false" type="profile" targetId="8ca1-6bcf-1086-ee34"/>
                   </infoLinks><constraints><constraint type="max" value="6" field="selections" scope="parent" shared="true" id="2277-3dda-d40d-81d5"/></constraints><costs><cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="4"/></costs>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="02b8-ea0a-0c64-99eb">
-                  <categoryLinks><categoryLink targetId="2d5e-e776-1751-6750" id="bda8-ca6b-b3dd-792b" primary="true" name="0. Rift "/></categoryLinks>
-                  <modifiers><modifier type="increment" value="1" field="b5e8-c6ed-0e47-f6ec"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="c1d6-d4c6-36dd-2b21" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="increment" value="1" field="5582-df92-3248-1b2a"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="c1d6-d4c6-36dd-2b21" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
-                  <constraints><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="b5e8-c6ed-0e47-f6ec" includeChildSelections="false" automatic="true"/><constraint type="max" value="0" field="selections" scope="parent" shared="true" id="5582-df92-3248-1b2a" includeChildSelections="false" automatic="true"/></constraints>
-                </selectionEntry>
-              </selectionEntries>
+                </selectionEntries>
               <costs>
                 <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="28"/>
               </costs>
@@ -2492,7 +2434,7 @@
         <modifier type="append" value="Heavy" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Infiltrator" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Tank Hunters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="c1d6-d4c6-36dd-2b21" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="MMG Team" hidden="false" id="47e4-d354-d5cb-660d">
       <categoryLinks>

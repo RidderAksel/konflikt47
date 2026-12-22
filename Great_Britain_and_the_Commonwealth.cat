@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="5" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="5" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="24a5-18e9-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="24a5-18e9-pubN65619" name="Konflikt 47: Defiance"/>
@@ -3299,23 +3299,6 @@
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="cfef-a48f-adc8-15c5">
               <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die (M21 Light Tesla Cannon)" hidden="false" id="cd96-ae8f-53f9-59c6">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="5c7d-b4f1-bac0-659d" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <modifiers>
-                    <modifier type="increment" value="1" field="0ea5-f84b-dce3-ba73">
-                      <conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="5f90-4e90-44a6-e9a0" shared="true" includeChildSelections="true"/></conditions>
-                    </modifier>
-                    <modifier type="increment" value="1" field="6dee-2fec-ccd4-7038">
-                      <conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="5f90-4e90-44a6-e9a0" shared="true" includeChildSelections="true"/></conditions>
-                    </modifier>
-                  </modifiers>
-                  <constraints>
-                    <constraint type="min" value="0" field="selections" scope="parent" shared="true" id="0ea5-f84b-dce3-ba73" includeChildSelections="false" automatic="true"/>
-                    <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="6dee-2fec-ccd4-7038" includeChildSelections="false" automatic="true"/>
-                  </constraints>
-                </selectionEntry>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="7d55-5bc6-0ffd-8edb" sortIndex="1">
                   <constraints>
                     <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="975d-0acd-f782-ff0a"/>
@@ -3415,7 +3398,7 @@
             <condition type="instanceOf" value="1" field="selections" scope="ancestor" childId="4855-ceb8-c64a-b359" shared="true" includeChildSelections="true"/>
           </conditions>
         </modifier>
-      </modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="5f90-4e90-44a6-e9a0" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="Mk IIC Automated Director" hidden="false" id="7d56-9e45-1d37-a3dd">
       <categoryLinks>
@@ -3423,7 +3406,7 @@
         <categoryLink targetId="c22f-b884-37ea-9f05" id="bcfb-a7bd-4743-5096" primary="true" name="Platoon Commander"/>
         <categoryLink targetId="2d5e-e776-1751-6750" id="46dc-44bc-5435-11fb" primary="false" name="0. Rift "/>
         <categoryLink name="Automated Infantry Platoon: Mk IIC Automated Director" hidden="false" id="ae13-811d-2bb5-4d44" targetId="486b-ae15-9b06-ea72" primary="false"/>
-      </categoryLinks>
+      <categoryLink name="0. Rift: 2nd Die" hidden="false" id="881c-409b-4462-ec96" targetId="96bd-19dd-177d-12e1" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="d18b-e2fa-fb55-af14" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
           <selectionEntries>
@@ -3445,15 +3428,6 @@
                     </infoLink>
                     <infoLink name="M21 Light Tesla Cannon" id="98f5-6353-c344-0428" hidden="false" type="profile" targetId="6534-d243-651e-0c9b"/>
                   </infoLinks>
-                </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="b08c-27cf-765a-c116">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="f8c4-8e92-265a-2973" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2da2-7dc4-285d-516e" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="59de-dc7d-3068-548d" includeChildSelections="false"/>
-                  </constraints>
                 </selectionEntry>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="3f2e-03ff-e643-91f5" sortIndex="1">
                   <constraints>

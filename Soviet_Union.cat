@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="40d1-39b1-1edb-3358" name="Soviet Bloc" revision="5" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="5" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="40d1-39b1-1edb-3358" name="Soviet Bloc" revision="6" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="6" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="85fb-de5c-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="85fb-de5c-pubN65619" name="Konflikt 47: Defiance"/>
@@ -1315,7 +1315,7 @@
       <categoryLinks>
         <categoryLink name="Seconded Hero Unit" hidden="false" id="6a72-bf48-9597-f80f" targetId="3fa8-2b18-d363-62c4" primary="true"/>
         <categoryLink name="0. Rift " hidden="false" id="034c-8e68-e919-55cc" targetId="2d5e-e776-1751-6750" primary="false"/>
-      <categoryLink name="Company Commander" hidden="false" id="0171-2db3-691a-5b1e" targetId="35b8-ba8c-8c8d-ed43" primary="false"/></categoryLinks>
+      <categoryLink name="Company Commander" hidden="false" id="0171-2db3-691a-5b1e" targetId="35b8-ba8c-8c8d-ed43" primary="false"/><categoryLink name="0. Rift: 2nd Die" hidden="false" id="3083-ab62-8398-5105" targetId="96bd-19dd-177d-12e1" primary="false"/></categoryLinks>
       <selectionEntryGroups>
         <selectionEntryGroup id="e2c2-8be6-49de-cf57" hidden="false">
           <selectionEntries>
@@ -1370,17 +1370,6 @@
           </infoLinks>
         </selectionEntryGroup>
       </selectionEntryGroups>
-      <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="086c-0c11-65ce-0d96">
-                  <categoryLinks>
-                    <categoryLink targetId="2d5e-e776-1751-6750" id="f20b-d5d3-4d9d-9559" primary="true" name="0. Rift "/>
-                  </categoryLinks>
-                  <constraints>
-                    <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="422b-e9a2-832d-a2b2" includeChildSelections="false"/>
-                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2196-7340-9d2e-9ef1" includeChildSelections="false"/>
-                  </constraints>
-                </selectionEntry>
-      </selectionEntries>
       <modifiers>
         <modifier type="append" value="Deadly (3) (Drugov) / Deadly (4) (Ursus Bodyguards)" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fearless" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
@@ -2198,12 +2187,7 @@
                 <selectionEntry type="upgrade" import="true" name="Anti-tank Grenades" hidden="false" id="c8b0-65a8-8d4b-db73">
                   <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4f87-4c29-122a-b57a"/></constraints><modifiers><modifier type="increment" value="2" field="d66a-aa5a-74b9-e93a"><repeats><repeat value="1" repeats="1" field="selections" scope="root-entry" childId="model" shared="true" roundUp="false" includeChildForces="false" includeChildSelections="true"/></repeats></modifier><modifier type="append" value="Tank Hunters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/></modifiers>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Second Rift Die" hidden="false" id="1336-84d8-e692-d85c">
-                  <categoryLinks><categoryLink targetId="2d5e-e776-1751-6750" id="ee28-754b-28b1-ab08" primary="true" name="0. Rift "/></categoryLinks>
-                  <modifiers><modifier type="increment" value="1" field="05f8-6a20-7fae-b9d8"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="564b-be47-37e9-f111" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier><modifier type="increment" value="1" field="b5ed-0e59-8967-5b65"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="root-entry" childId="564b-be47-37e9-f111" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
-                  <constraints><constraint type="min" value="0" field="selections" scope="parent" shared="true" id="05f8-6a20-7fae-b9d8" includeChildSelections="false" automatic="true"/><constraint type="max" value="0" field="selections" scope="parent" shared="true" id="b5ed-0e59-8967-5b65" includeChildSelections="false" automatic="true"/></constraints>
-                </selectionEntry>
-              </selectionEntries>
+                </selectionEntries>
               <costs>
                 <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="33"/>
               </costs>
@@ -2221,7 +2205,7 @@
       <modifiers>
         <modifier type="append" value="Fanatics" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
         <modifier type="append" value="Fast" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
-      </modifiers>
+      <modifier type="add" value="96bd-19dd-177d-12e1" field="category"><conditionGroups><conditionGroup type="or"><conditions><condition type="atLeast" value="1" field="selections" scope="self" childId="564b-be47-37e9-f111" shared="true" includeChildSelections="true"/></conditions></conditionGroup></conditionGroups></modifier></modifiers>
     </selectionEntry>
     <selectionEntry type="unit" import="true" name="MMG Team" hidden="false" id="1bb1-a85f-5b38-2bc8">
       <categoryLinks>
