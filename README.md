@@ -20,7 +20,14 @@ Data files for **Konflikt '47** (Warlord Games), updated to the **December 2026 
 - Army special rules listed under each nation's *Rules Reference* entry.
 
 ## Using the files
-**NewRecruit:** add this repository as a data source, or download the latest release and import the `.cat` and `.gst` files.
+**NewRecruit (local files):** adding this repository by its GitHub link does not update properly at the moment; the NewRecruit developers are looking into it. Until then:
+
+1. On this page, click *Code → Download ZIP* and unpack it.
+2. In NewRecruit, go to *Games → Add games*.
+3. Choose the folder option and pick the unpacked folder.
+
+To update, download the ZIP again and repeat the steps.
+
 **BattleScribe:** add the repository URL under *Manage Data → Add Data Source*.
 
 ## Disclaimer

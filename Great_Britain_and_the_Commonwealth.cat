@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="8" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="8" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
+<catalogue id="5834-de01-a2ac-e31f" name="British Commonwealth" revision="11" battleScribeVersion="2.03" library="false" gameSystemId="a8d3-645d-2f6f-d49e" gameSystemRevision="11" xmlns="http://www.battlescribe.net/schema/catalogueSchema" type="catalogue">
   <publications>
     <publication id="24a5-18e9-pubN65551" name="Konflikt 47 Rules"/>
     <publication id="24a5-18e9-pubN65619" name="Konflikt 47: Defiance"/>
@@ -63,7 +63,7 @@
         <categoryLink targetId="c22f-b884-37ea-9f05" id="72e8-0fef-3152-1bf4" primary="true" name="Platoon Commander"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="8e48-14d3-5b22-abef" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="8e48-14d3-5b22-abef" hidden="false" defaultSelectionEntryId="df27-588c-cb80-ac44">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="df27-588c-cb80-ac44">
               <selectionEntryGroups>
@@ -116,10 +116,7 @@
                     <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="7bd5-e257-b54a-e95a" includeChildSelections="false" automatic="true"/>
                   </constraints>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Officer Upgrades" hidden="false" id="465d-b50a-52a7-57f8" sortIndex="3">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="36a4-a44d-054a-ab1b"/></constraints><selectionEntryGroups><selectionEntryGroup name="Hero Point (max 1)" id="afdd-5b30-fe7c-5f7a" hidden="false"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="760d-6c04-ee32-d8ee" includeChildSelections="true"/></constraints><selectionEntries>
+              <selectionEntryGroup name="Officer Upgrades" id="afdd-5b30-fe7c-5f7a" hidden="false" sortIndex="3"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="760d-6c04-ee32-d8ee" includeChildSelections="true"/></constraints><selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Guts" hidden="false" id="a20f-892c-8452-986d">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/>
@@ -127,10 +124,7 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8b24-eb76-9d32-d062" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Guts" id="9689-4b4f-2c2b-2db4" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Rift Mastery" hidden="false" id="cdde-0b74-2b65-0f39">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -138,12 +132,10 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d49d-59d6-3c30-1739" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Rift Mastery" id="af98-bcdc-18a0-f54c" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                   </selectionEntries>
-                </selectionEntryGroup></selectionEntryGroups></selectionEntry>
+                </selectionEntryGroup></selectionEntryGroups>
+              <selectionEntries>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="112e-8232-90d8-0631" sortIndex="1">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="6f23-5558-8dc5-1ea2"/>
@@ -287,7 +279,7 @@
                     <infoLink name="Regular Soldier" id="77bc-bfd4-8936-3425" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
                       <modifiers>
                         <modifier type="set" value="Officer" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -348,10 +340,7 @@
                     <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="848b-eeac-1dad-2a71" includeChildSelections="false" automatic="true"/>
                   </constraints>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Officer Upgrades" hidden="false" id="6109-fc62-d94c-9553" sortIndex="3">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bea8-fedc-4b91-6c15"/></constraints><selectionEntryGroups><selectionEntryGroup name="Hero Point (max 1)" id="e72e-62bf-a06c-e0e3" hidden="false"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bdef-0186-5443-c1ab" includeChildSelections="true"/></constraints><selectionEntries>
+              <selectionEntryGroup name="Officer Upgrades" id="e72e-62bf-a06c-e0e3" hidden="false" sortIndex="3"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bdef-0186-5443-c1ab" includeChildSelections="true"/></constraints><selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Guts" hidden="false" id="0055-b80d-7538-7161">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/>
@@ -359,10 +348,7 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6104-9f59-7ef9-d404" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Guts" id="f2d3-eaf7-b636-2e3a" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Rift Mastery" hidden="false" id="4857-424f-591f-b1bc">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -372,7 +358,8 @@
                       </constraints>
                       </selectionEntry>
                   </selectionEntries>
-                </selectionEntryGroup></selectionEntryGroups></selectionEntry>
+                </selectionEntryGroup></selectionEntryGroups>
+              <selectionEntries>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="77e7-925c-451f-8318" sortIndex="1">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="c9d4-1e58-f902-0f1a"/>
@@ -397,7 +384,7 @@
                     <infoLink name="Inexperienced Soldier" id="d09f-38bb-5f98-4b03" hidden="false" type="profile" targetId="7e20-d740-27fc-03f2">
                       <modifiers>
                         <modifier type="set" value="Officer" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -577,10 +564,7 @@
                     <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="91eb-e0fa-5e03-2072" includeChildSelections="false" automatic="true"/>
                   </constraints>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Officer Upgrades" hidden="false" id="5814-8ad3-21f0-c2ce" sortIndex="3">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bf5e-8746-9069-8a07"/></constraints><selectionEntryGroups><selectionEntryGroup name="Hero Point (max 1)" id="35a1-33e0-7edb-1fca" hidden="false"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0104-15a8-fd28-ea22" includeChildSelections="true"/></constraints><selectionEntries>
+              <selectionEntryGroup name="Officer Upgrades" id="35a1-33e0-7edb-1fca" hidden="false" sortIndex="3"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0104-15a8-fd28-ea22" includeChildSelections="true"/></constraints><selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Guts" hidden="false" id="67be-f92d-101b-9e30">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/>
@@ -588,10 +572,7 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="38aa-fa47-ba72-e4ca" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Guts" id="7842-b8e6-4429-d2d0" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Rift Mastery" hidden="false" id="dee8-ce5e-c498-3251">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -599,12 +580,10 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="00fb-8029-54c1-df1c" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Rift Mastery" id="2160-f810-b730-9fee" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                   </selectionEntries>
-                </selectionEntryGroup></selectionEntryGroups></selectionEntry>
+                </selectionEntryGroup></selectionEntryGroups>
+              <selectionEntries>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="8116-4fb0-60d7-801f" sortIndex="1">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="6622-a352-45d4-124c"/>
@@ -625,7 +604,7 @@
                     <infoLink name="Veteran Soldier" id="f3fa-974d-4bbd-3edb" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                       <modifiers>
                         <modifier type="set" value="Officer" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -771,7 +750,7 @@
         <categoryLink targetId="c22f-b884-37ea-9f05" id="f919-9ea2-1b69-30bb" primary="true" name="Platoon Commander"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="74fd-21d7-0692-662d" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="74fd-21d7-0692-662d" hidden="false" defaultSelectionEntryId="80cf-b306-2cd3-321d">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="80cf-b306-2cd3-321d">
               <selectionEntryGroups>
@@ -1015,7 +994,7 @@
                     <infoLink name="Regular Soldier in Grade 1: Heavy Powered Armour" id="99fd-a113-e6a0-46c8" hidden="false" type="profile" targetId="fd08-418a-f05d-e01b">
                       <modifiers>
                         <modifier type="set" value="Officer in Grade 1: Heavy Powered Armour" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -1113,7 +1092,7 @@
                     <infoLink name="Veteran Soldier in Grade 1: Heavy Powered Armour" id="0e5d-20e0-6aa8-b5d6" hidden="false" type="profile" targetId="5d58-dda1-2ec3-a1a7">
                       <modifiers>
                         <modifier type="set" value="Officer in Grade 1: Heavy Powered Armour" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -1305,7 +1284,7 @@
         <categoryLink name="Platoon Command Vehicle" hidden="false" id="8066-3e36-58e7-1a4c" targetId="a2b5-ffdb-ec3c-82ab" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="d75c-d145-c7e9-972b" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="d75c-d145-c7e9-972b" hidden="false" defaultSelectionEntryId="dc6f-4ddb-2958-00d1">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="dc6f-4ddb-2958-00d1">
               <costs>
@@ -1508,7 +1487,7 @@
         <categoryLink name="Automated Infantry Platoon: Automated Carriers" hidden="false" id="46af-8fd5-7eba-afaf" targetId="528c-9bc9-e68c-75e0" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="5e65-044f-9a87-82b8" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="5e65-044f-9a87-82b8" hidden="false" defaultSelectionEntryId="d47b-a1c9-0df3-d9f5">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="d47b-a1c9-0df3-d9f5">
               <costs>
@@ -1566,7 +1545,7 @@
         <categoryLink name="Company Commander" hidden="false" id="09e3-fece-23a9-798f" targetId="35b8-ba8c-8c8d-ed43" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="ba5f-d665-14db-005b" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="ba5f-d665-14db-005b" hidden="false" defaultSelectionEntryId="e90e-95ef-e507-afe8">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="e90e-95ef-e507-afe8">
               <selectionEntryGroups>
@@ -1730,7 +1709,7 @@
                     <infoLink name="Regular Soldier in Grade 1: Heavy Powered Armour" id="f534-c0e2-4815-f143" hidden="false" type="profile" targetId="fd08-418a-f05d-e01b">
                       <modifiers>
                         <modifier type="set" value="Officer in Grade 1: Heavy Powered Armour" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -1828,7 +1807,7 @@
                     <infoLink name="Veteran Soldier in Grade 1: Heavy Powered Armour" id="4437-153e-86e6-6025" hidden="false" type="profile" targetId="5d58-dda1-2ec3-a1a7">
                       <modifiers>
                         <modifier type="set" value="Officer in Grade 1: Heavy Powered Armour" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -1936,7 +1915,7 @@
         <categoryLink name="Company Commander" hidden="false" id="3fde-2b7c-a2d8-ecf4" targetId="35b8-ba8c-8c8d-ed43" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="3305-725a-0922-5397" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="3305-725a-0922-5397" hidden="false" defaultSelectionEntryId="56dc-5fe5-004c-d832">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="56dc-5fe5-004c-d832">
               <selectionEntryGroups>
@@ -1989,10 +1968,7 @@
                     <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="92a4-3a29-293a-4276" includeChildSelections="false" automatic="true"/>
                   </constraints>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Officer Upgrades" hidden="false" id="5e43-68f2-3174-c119" sortIndex="3">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6e28-2e26-e38d-aabd"/></constraints><selectionEntryGroups><selectionEntryGroup name="Hero Point (max 1)" id="982e-ef58-b00f-544c" hidden="false"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="157f-1d76-18ba-740f" includeChildSelections="true"/></constraints><selectionEntries>
+              <selectionEntryGroup name="Officer Upgrades" id="982e-ef58-b00f-544c" hidden="false" sortIndex="3"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="157f-1d76-18ba-740f" includeChildSelections="true"/></constraints><selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Guts" hidden="false" id="bf9c-3d1d-ec2e-3e6f">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/>
@@ -2000,10 +1976,7 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f48-e81a-e75e-2290" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Guts" id="6767-d549-314c-49ea" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Rift Mastery" hidden="false" id="b48a-2081-8f16-4368">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -2011,12 +1984,10 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="124b-9700-89bc-e3e3" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Rift Mastery" id="f377-150b-bbbf-700c" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                   </selectionEntries>
-                </selectionEntryGroup></selectionEntryGroups></selectionEntry>
+                </selectionEntryGroup></selectionEntryGroups>
+              <selectionEntries>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="cc3f-051d-1aa8-8ad0" sortIndex="1">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="5618-1ebc-d8e9-5350"/>
@@ -2080,7 +2051,7 @@
                     <infoLink name="Regular Soldier" id="c7e2-c062-07b2-7a31" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
                       <modifiers>
                         <modifier type="set" value="Officer" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -2141,10 +2112,7 @@
                     <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="b486-8e00-264a-3e35" includeChildSelections="false" automatic="true"/>
                   </constraints>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Officer Upgrades" hidden="false" id="b498-8112-1ad2-9ddf" sortIndex="3">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b89d-5e6a-433a-4e52"/></constraints><selectionEntryGroups><selectionEntryGroup name="Hero Point (max 1)" id="ab6c-5b2d-1dac-fcaa" hidden="false"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="86df-a67f-492a-6d62" includeChildSelections="true"/></constraints><selectionEntries>
+              <selectionEntryGroup name="Officer Upgrades" id="ab6c-5b2d-1dac-fcaa" hidden="false" sortIndex="3"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="86df-a67f-492a-6d62" includeChildSelections="true"/></constraints><selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Guts" hidden="false" id="2403-86d2-6caa-5835">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/>
@@ -2152,10 +2120,7 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a59d-dc71-656a-5206" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Guts" id="2246-e211-75a3-08b1" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Rift Mastery" hidden="false" id="7288-de7c-8d92-5eb6">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -2165,7 +2130,8 @@
                       </constraints>
                       </selectionEntry>
                   </selectionEntries>
-                </selectionEntryGroup></selectionEntryGroups></selectionEntry>
+                </selectionEntryGroup></selectionEntryGroups>
+              <selectionEntries>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="2ad4-8ff1-f79a-80af" sortIndex="1">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="7fb2-1aef-a092-e7ab"/>
@@ -2190,7 +2156,7 @@
                     <infoLink name="Inexperienced Soldier" id="081d-d441-07c6-0018" hidden="false" type="profile" targetId="7e20-d740-27fc-03f2">
                       <modifiers>
                         <modifier type="set" value="Officer" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -2290,10 +2256,7 @@
                     <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="ecd7-eb87-e241-4a5e" includeChildSelections="false" automatic="true"/>
                   </constraints>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
-              <selectionEntries>
-                <selectionEntry type="upgrade" import="true" name="Officer Upgrades" hidden="false" id="8c2c-d7a0-9410-d654" sortIndex="3">
-                  <constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bb8d-8858-a159-0cac"/></constraints><selectionEntryGroups><selectionEntryGroup name="Hero Point (max 1)" id="805f-4a13-f65f-f894" hidden="false"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7ef8-8af3-baab-5c0d" includeChildSelections="true"/></constraints><selectionEntries>
+              <selectionEntryGroup name="Officer Upgrades" id="805f-4a13-f65f-f894" hidden="false" sortIndex="3"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="7ef8-8af3-baab-5c0d" includeChildSelections="true"/></constraints><selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Guts" hidden="false" id="3ada-f8c9-0b0a-a7c9">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="10"/>
@@ -2301,10 +2264,7 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e000-2169-ca05-10f2" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Guts" id="1c86-162d-a476-fef5" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="1 Point of Rift Mastery" hidden="false" id="7884-b58e-9a08-c25b">
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -2312,12 +2272,10 @@
                       <constraints>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c053-fa0b-28e1-542c" includeChildSelections="false" automatic="true"/>
                       </constraints>
-                      <rules>
-                        <rule name="1 Point of Rift Mastery" id="244f-b64b-586a-1bfd" hidden="false"/>
-                      </rules>
-                    </selectionEntry>
+                      </selectionEntry>
                   </selectionEntries>
-                </selectionEntryGroup></selectionEntryGroups></selectionEntry>
+                </selectionEntryGroup></selectionEntryGroups>
+              <selectionEntries>
                 <selectionEntry type="model" import="true" name="Additional Soldiers" hidden="false" id="3879-1d3b-7907-e409" sortIndex="1">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="395d-ebbf-6cac-065d"/>
@@ -2338,7 +2296,7 @@
                     <infoLink name="Veteran Soldier" id="1f55-47c0-5f2f-ab87" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                       <modifiers>
                         <modifier type="set" value="Officer" field="name"/>
-                        <modifier type="append" value="Officer" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Officers" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -2405,7 +2363,7 @@
         <categoryLink targetId="fbeb-a752-fa73-99f4" id="4977-d9d0-4d0d-bac6" primary="true" name="Anti-tank Gun"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="6cab-73ed-a361-108d" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="6cab-73ed-a361-108d" hidden="false" defaultSelectionEntryId="58b8-4fea-d5d5-3048">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="58b8-4fea-d5d5-3048">
               <costs>
@@ -2493,7 +2451,7 @@
         <categoryLink targetId="f7fd-dcdf-dfea-be72" id="a3ec-5f51-1c8f-d754" primary="true" name="Specialist Infantry"/>
       <categoryLink name="Fast or Flight" hidden="false" id="0e66-ea98-9ba5-0084" targetId="5ac8-4fe1-d401-cc83" primary="false"/></categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="7e49-c2b8-b4d5-c503" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="7e49-c2b8-b4d5-c503" hidden="false" defaultSelectionEntryId="9024-4f1e-0754-a1e4">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="9024-4f1e-0754-a1e4">
               <selectionEntries>
@@ -2517,7 +2475,7 @@
                 <selectionEntry type="model" import="true" name="War Dog" hidden="false" id="16da-d7c9-0fd1-6c8c" sortIndex="1">
                   <constraints>
                     <constraint type="min" value="3" field="selections" scope="parent" shared="true" id="98c0-d780-0ab8-2e38"/>
-                    <constraint type="max" value="0" field="selections" scope="parent" shared="true" id="105b-e6df-52ed-0cd9"/>
+                    <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="105b-e6df-52ed-0cd9"/>
                   </constraints>
                   <costs>
                     <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="27"/>
@@ -2526,14 +2484,7 @@
                     <infoLink name="War Dog" id="6114-bdae-2f24-2384" hidden="false" type="profile" targetId="5cd6-d8e1-88c3-5a7c"/>
                     <infoLink name="Teeth" id="907e-ba98-3c1b-459d" hidden="false" type="profile" targetId="cd7f-9b28-bb03-4291"/>
                   </infoLinks>
-                  <modifiers>
-                    <modifier type="increment" value="3" field="105b-e6df-52ed-0cd9">
-                      <repeats>
-                        <repeat value="1" repeats="1" field="selections" scope="root-entry" childId="847e-10f7-8364-a466" shared="true" roundUp="false" includeChildSelections="true"/>
-                      </repeats>
-                    </modifier>
-                  </modifiers>
-                </selectionEntry>
+                  <modifiers><modifier type="set" value="6" field="105b-e6df-52ed-0cd9"><conditions><condition type="atLeast" value="2" field="selections" scope="root-entry" childId="847e-10f7-8364-a466" shared="true" includeChildSelections="true"/></conditions></modifier><modifier type="set" value="9" field="105b-e6df-52ed-0cd9"><conditions><condition type="atLeast" value="3" field="selections" scope="root-entry" childId="847e-10f7-8364-a466" shared="true" includeChildSelections="true"/></conditions></modifier></modifiers></selectionEntry>
               </selectionEntries>
             </selectionEntry>
           </selectionEntries>
@@ -2552,7 +2503,7 @@
         <categoryLink targetId="f7fd-dcdf-dfea-be72" id="5fd7-0b15-db83-9859" primary="true" name="Specialist Infantry"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="1023-ed87-9668-16c1" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="1023-ed87-9668-16c1" hidden="false" defaultSelectionEntryId="ee08-c627-810a-f9d4">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="ee08-c627-810a-f9d4">
               <selectionEntryGroups>
@@ -2674,7 +2625,7 @@
         <categoryLink name="Infantry" hidden="false" id="dcd7-214d-795d-6365" targetId="2ed4-6e7d-f2ed-c854" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="99db-6c2a-9afb-03e5" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="99db-6c2a-9afb-03e5" hidden="false" defaultSelectionEntryId="5307-8e3a-9b40-7757">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="5307-8e3a-9b40-7757">
               <selectionEntries>
@@ -2749,7 +2700,7 @@
         <categoryLink name="Infantry" hidden="false" id="9924-aa74-6199-9f10" targetId="2ed4-6e7d-f2ed-c854" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="4305-2bf6-e46e-b9e6" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="4305-2bf6-e46e-b9e6" hidden="false" defaultSelectionEntryId="0674-01c9-3193-d753">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="0674-01c9-3193-d753">
               <selectionEntries>
@@ -3198,7 +3149,7 @@
         <categoryLink name="Automated Infantry Platoon: Mk I Automated Infantry Squads" hidden="false" id="f2fa-9837-0e63-3407" targetId="b663-2a33-41bf-d4c8" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="e754-95e0-a030-8dae" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="e754-95e0-a030-8dae" hidden="false" defaultSelectionEntryId="3241-05de-3114-22c1">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="3241-05de-3114-22c1">
               <selectionEntries>
@@ -3248,7 +3199,7 @@
                     </modifier>
                   </modifiers>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Close Combat Blades (+1 Pen at Close Quarters, Tough Fighters)" hidden="false" id="8623-8974-59b4-a40b">
+                <selectionEntry type="upgrade" import="true" name="Close Combat Blades" hidden="false" id="8623-8974-59b4-a40b">
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4e02-f36f-7cd9-8da5"/>
                   </constraints>
@@ -3260,7 +3211,7 @@
                     </modifier>
                     <modifier type="append" value="Tough Fighters" field="157b-681f-01cf-4ca5" scope="root-entry" affects="self.entries.recursive.profiles.Soldier" join=", "/>
                   </modifiers>
-                </selectionEntry>
+                <infoLinks><infoLink name="Close Combat Blades" id="d6dc-0cf4-d3aa-ba53" hidden="false" type="profile" targetId="8078-c3d7-aa42-710a"/></infoLinks></selectionEntry>
               </selectionEntries>
             </selectionEntry>
           </selectionEntries>
@@ -3295,7 +3246,7 @@
         <categoryLink name="Automated Infantry Platoon: Mk II Heavy Automated Infantry Squads" hidden="false" id="d3a9-2e04-508c-1b5c" targetId="d8c9-11e9-2769-3b72" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="bcd5-6004-fe6c-7eb1" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="bcd5-6004-fe6c-7eb1" hidden="false" defaultSelectionEntryId="cfef-a48f-adc8-15c5">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="cfef-a48f-adc8-15c5">
               <selectionEntries>
@@ -3315,14 +3266,14 @@
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Close Combat Blades (+1 Pen at Close Quarters, Tough Fighters)" hidden="false" id="0b2a-749b-7e67-3a3e" sortIndex="2">
+                <selectionEntry type="upgrade" import="true" name="Close Combat Blades" hidden="false" id="0b2a-749b-7e67-3a3e" sortIndex="2">
                   <constraints>
                     <constraint type="max" value="4" field="selections" scope="parent" shared="true" id="c948-f590-eb28-6d22" includeChildSelections="false"/>
                   </constraints>
                   <costs>
                     <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="3"/>
                   </costs>
-                </selectionEntry>
+                <infoLinks><infoLink name="Close Combat Blades" id="681d-13cc-acc1-70af" hidden="false" type="profile" targetId="8078-c3d7-aa42-710a"/></infoLinks></selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
                 <selectionEntryGroup name="Weapons" id="e697-3ecb-0164-2fa0" hidden="false" defaultSelectionEntryId="4e43-dcd7-5f31-0732">
@@ -3408,7 +3359,7 @@
         <categoryLink name="Automated Infantry Platoon: Mk IIC Automated Director" hidden="false" id="ae13-811d-2bb5-4d44" targetId="486b-ae15-9b06-ea72" primary="false"/>
       <categoryLink name="0. Rift: 2nd Die" hidden="false" id="881c-409b-4462-ec96" targetId="96bd-19dd-177d-12e1" primary="false"/></categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="d18b-e2fa-fb55-af14" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="d18b-e2fa-fb55-af14" hidden="false" defaultSelectionEntryId="fee7-58f6-fdef-3bf2">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="fee7-58f6-fdef-3bf2">
               <selectionEntries>
@@ -3445,14 +3396,14 @@
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
-                <selectionEntry type="upgrade" import="true" name="Close Combat Blades (+1 Pen at Close Quarters, Tough Fighters)" hidden="false" id="8c37-b5e3-ac8d-f22b" sortIndex="2">
+                <selectionEntry type="upgrade" import="true" name="Close Combat Blades" hidden="false" id="8c37-b5e3-ac8d-f22b" sortIndex="2">
                   <constraints>
                     <constraint type="max" value="2" field="selections" scope="parent" shared="true" id="57bf-23a1-7ad2-cabc" includeChildSelections="false"/>
                   </constraints>
                   <costs>
                     <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="3"/>
                   </costs>
-                </selectionEntry>
+                <infoLinks><infoLink name="Close Combat Blades" id="7cdb-549e-3d65-e99a" hidden="false" type="profile" targetId="8078-c3d7-aa42-710a"/></infoLinks></selectionEntry>
               </selectionEntries>
               <selectionEntryGroups>
                 <selectionEntryGroup name="Weapons" id="6cce-71a0-e211-9315" hidden="false" defaultSelectionEntryId="7e95-33aa-3e87-b1fe">
@@ -3598,7 +3549,7 @@
         <categoryLink targetId="8449-e967-55fd-268c" id="83d2-923a-07fd-8f8b" primary="true" name="Anti-tank team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="2404-e81e-48ec-3adc" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="2404-e81e-48ec-3adc" hidden="false" defaultSelectionEntryId="83f6-6b9f-7669-8466">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Inexperienced" hidden="false" id="b58a-757f-765a-a0ce">
               <costs>
@@ -3655,7 +3606,7 @@
         <categoryLink name="Forward Observer" hidden="false" id="169f-c311-6b66-c175" targetId="6f18-9ef0-2ace-72e7" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="ab39-e712-c1e7-f9f4" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="ab39-e712-c1e7-f9f4" hidden="false" defaultSelectionEntryId="a115-9f65-5556-c97d">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="a115-9f65-5556-c97d">
               <selectionEntryGroups>
@@ -3845,7 +3796,7 @@
         <categoryLink name="Forward Observer" hidden="false" id="7eb9-fcd0-3642-ab06" targetId="6f18-9ef0-2ace-72e7" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="2975-38c6-a531-a178" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="2975-38c6-a531-a178" hidden="false" defaultSelectionEntryId="dee0-a000-9e99-bc07">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="dee0-a000-9e99-bc07">
               <selectionEntryGroups>
@@ -4036,7 +3987,7 @@
         <categoryLink targetId="2f03-42ea-6b7c-b39f" id="752f-b27f-35eb-5aac" primary="true" name="Machine Gun team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="612e-aeac-3c90-bc6c" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="612e-aeac-3c90-bc6c" hidden="false" defaultSelectionEntryId="fbf1-1e4d-5b47-2149">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Inexperienced" hidden="false" id="5acd-a13a-757e-3374">
               <costs>
@@ -4087,7 +4038,7 @@
         <categoryLink targetId="13f6-4032-35e7-2daa" id="3819-bf76-85a9-82fb" primary="true" name="Sniper team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="e97f-8db0-17d1-dbc8" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="e97f-8db0-17d1-dbc8" hidden="false" defaultSelectionEntryId="495b-a321-9f52-00bf">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="495b-a321-9f52-00bf">
               <selectionEntryGroups>
@@ -4100,7 +4051,7 @@
                     </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="Anti-Tank Rifle" hidden="false" id="64ba-31bc-fbc3-1445" sortIndex="2">
                       <infoLinks>
-                        <infoLink name="Anti-tank Rifle" id="b122-13e7-7037-bfbd" hidden="false" type="profile" targetId="7916-f7c3-0dfe-0e00"/>
+                        <infoLink name="Anti-tank Rifle" id="b122-13e7-7037-bfbd" hidden="false" type="profile" targetId="7916-f7c3-0dfe-0e00"><modifiers><modifier type="append" value="Scoped Anti-tank Rifle" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                       </infoLinks>
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -4156,7 +4107,7 @@
               <infoLinks>
                 <infoLink name="Regular Soldier" id="7a8b-4f87-0f5b-3137" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
                   <modifiers>
-                    <modifier type="set" value="Sniper" field="name"/>
+                    <modifier type="set" value="Team Leader" field="name"/>
                   </modifiers>
                 </infoLink>
                 <infoLink name="Regular Soldier" id="803c-f97d-082d-872b" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
@@ -4178,7 +4129,7 @@
                     </selectionEntry>
                     <selectionEntry type="upgrade" import="true" name="Anti-Tank Rifle" hidden="false" id="f322-baa1-5c2f-4836" sortIndex="2">
                       <infoLinks>
-                        <infoLink name="Anti-tank Rifle" id="979d-0370-12b3-724b" hidden="false" type="profile" targetId="7916-f7c3-0dfe-0e00"/>
+                        <infoLink name="Anti-tank Rifle" id="979d-0370-12b3-724b" hidden="false" type="profile" targetId="7916-f7c3-0dfe-0e00"><modifiers><modifier type="append" value="Scoped Anti-tank Rifle" field="459c-aa52-c6fb-811a" join=", "/></modifiers></infoLink>
                       </infoLinks>
                       <costs>
                         <cost name="Points" typeId="d66a-aa5a-74b9-e93a" value="15"/>
@@ -4234,7 +4185,7 @@
               <infoLinks>
                 <infoLink name="Veteran Soldier" id="49c1-eee5-e977-3da5" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                   <modifiers>
-                    <modifier type="set" value="Sniper" field="name"/>
+                    <modifier type="set" value="Team Leader" field="name"/>
                   </modifiers>
                 </infoLink>
                 <infoLink name="Veteran Soldier" id="7645-6893-752a-ff20" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
@@ -4260,7 +4211,7 @@
         <categoryLink name="Automated Infantry Platoon: Hunter Platforms" hidden="false" id="8e07-6cef-e885-9673" targetId="271a-d183-8d1a-ae5d" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="5ecd-0db5-bd46-5aab" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="5ecd-0db5-bd46-5aab" hidden="false" defaultSelectionEntryId="1e9b-494b-40ee-befb">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="1e9b-494b-40ee-befb">
               <costs>
@@ -4296,7 +4247,7 @@
         <categoryLink targetId="8449-e967-55fd-268c" id="bd00-626a-dadc-6a70" primary="true" name="Anti-tank team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="b023-6d11-583f-c0ff" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="b023-6d11-583f-c0ff" hidden="false" defaultSelectionEntryId="e39f-4727-5714-38b4">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Inexperienced" hidden="false" id="b745-f3f5-91b5-0027">
               <costs>
@@ -4357,7 +4308,7 @@
         <categoryLink name="Platoon Command Vehicle" hidden="false" id="4247-4d75-3c4f-1f5a" targetId="a2b5-ffdb-ec3c-82ab" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="8bbc-4cf6-afa8-35b4" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="8bbc-4cf6-afa8-35b4" hidden="false" defaultSelectionEntryId="1de6-1c6a-8ed7-0db6">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="1de6-1c6a-8ed7-0db6">
               <costs>
@@ -4435,7 +4386,7 @@
         <categoryLink name="Platoon Command Vehicle" hidden="false" id="c3d9-05c2-230a-4e98" targetId="a2b5-ffdb-ec3c-82ab" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="5f66-aca8-dc90-ba26" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="5f66-aca8-dc90-ba26" hidden="false" defaultSelectionEntryId="b9bc-52ce-ee79-e29b">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="b9bc-52ce-ee79-e29b">
               <costs>
@@ -4545,7 +4496,7 @@
         <categoryLink targetId="9fee-9004-e1a7-f05f" id="0d8c-e6fd-890b-2ce4" primary="false" name="Armoured Walker"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="80ce-1d99-234d-daa2" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="80ce-1d99-234d-daa2" hidden="false" defaultSelectionEntryId="aef8-5822-140d-25b7">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="aef8-5822-140d-25b7">
               <costs>
@@ -4678,7 +4629,7 @@
         <categoryLink targetId="2d5e-e776-1751-6750" id="e940-ca2f-345c-9a12" primary="false" name="0. Rift "/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="1054-d0b8-1d7b-1e10" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="1054-d0b8-1d7b-1e10" hidden="false" defaultSelectionEntryId="3182-08cd-9f4d-2943">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="3182-08cd-9f4d-2943">
               <costs>
@@ -4968,7 +4919,7 @@
         <categoryLink targetId="36ac-219c-86a2-c915" id="8e53-80a7-663d-6741" primary="false" name="Tank"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="d873-5c83-a910-4b7e" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="d873-5c83-a910-4b7e" hidden="false" defaultSelectionEntryId="9727-59e4-7756-a1e2">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="9727-59e4-7756-a1e2">
               <costs>
@@ -5207,7 +5158,7 @@
         <categoryLink targetId="9fee-9004-e1a7-f05f" id="9c39-b404-329c-0e6a" primary="false" name="Armoured Walker"/>
       <categoryLink name="0. Rift " hidden="false" id="a682-c9ff-003f-678e" targetId="2d5e-e776-1751-6750" primary="false"/></categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="d5b3-9aa0-9cf8-3510" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="d5b3-9aa0-9cf8-3510" hidden="false" defaultSelectionEntryId="14a7-6150-7acf-9978">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="14a7-6150-7acf-9978">
               <costs>
@@ -5261,7 +5212,7 @@
         <categoryLink targetId="36ac-219c-86a2-c915" id="bf05-a9f7-2393-742e" primary="false" name="Tank"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="d0a2-7a14-b668-edec" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="d0a2-7a14-b668-edec" hidden="false" defaultSelectionEntryId="08bd-b430-d5e3-316b">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="08bd-b430-d5e3-316b">
               <costs>
@@ -5618,7 +5569,7 @@
         <categoryLink targetId="9fee-9004-e1a7-f05f" id="a665-4687-43ee-8f95" primary="false" name="Armoured Walker"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="cf31-0f69-89a0-e094" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="cf31-0f69-89a0-e094" hidden="false" defaultSelectionEntryId="cc30-3a92-1eaf-d4a3">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="cc30-3a92-1eaf-d4a3">
               <costs>
@@ -5748,7 +5699,7 @@
         <categoryLink targetId="9fee-9004-e1a7-f05f" id="f0c6-2bb3-e9d9-a012" primary="false" name="Armoured Walker"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="bdad-b325-2d2c-f9da" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="bdad-b325-2d2c-f9da" hidden="false" defaultSelectionEntryId="e2f6-a39a-6882-4707">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="e2f6-a39a-6882-4707">
               <costs>
@@ -5869,7 +5820,7 @@
         <categoryLink targetId="2d5e-e776-1751-6750" id="60e7-d1a1-f4f8-fd72" primary="false" name="0. Rift "/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="17a4-275f-9816-24ea" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="17a4-275f-9816-24ea" hidden="false" defaultSelectionEntryId="0c8f-34b4-c9fb-a123">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="0c8f-34b4-c9fb-a123">
               <costs>
@@ -5949,7 +5900,7 @@
         <categoryLink targetId="9fee-9004-e1a7-f05f" id="ab4b-0e4c-42e6-6e4e" primary="false" name="Armoured Walker"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="fd06-8351-5a76-8f17" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="fd06-8351-5a76-8f17" hidden="false" defaultSelectionEntryId="1199-1756-d8c2-93be">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="1199-1756-d8c2-93be">
               <costs>
@@ -5965,12 +5916,12 @@
                 <infoLink name="Light Automatic Cannon" id="ce93-b224-1553-bd19" hidden="false" type="profile" targetId="3535-eaad-17bd-9418">
                   <modifiers>
                     <modifier type="set" value="Forward-Facing Twin Light Automatic Cannon" field="name"/>
-                  </modifiers>
+                  <modifier type="append" value="Same Target" field="459c-aa52-c6fb-811a" join=", "/></modifiers>
                 </infoLink>
                 <infoLink name="Light Automatic Cannon" id="1489-d87b-2553-4a72" hidden="false" type="profile" targetId="3535-eaad-17bd-9418">
                   <modifiers>
                     <modifier type="set" value="Forward-Facing Twin Light Automatic Cannon" field="name"/>
-                  </modifiers>
+                  <modifier type="append" value="Same Target" field="459c-aa52-c6fb-811a" join=", "/></modifiers>
                 </infoLink>
               </infoLinks>
               <selectionEntryGroups>
@@ -6055,12 +6006,12 @@
                 <infoLink name="Light Automatic Cannon" id="01a1-abb7-2b77-13c4" hidden="false" type="profile" targetId="3535-eaad-17bd-9418">
                   <modifiers>
                     <modifier type="set" value="Forward-Facing Twin Light Automatic Cannon" field="name"/>
-                  </modifiers>
+                  <modifier type="append" value="Same Target" field="459c-aa52-c6fb-811a" join=", "/></modifiers>
                 </infoLink>
                 <infoLink name="Light Automatic Cannon" id="4386-3d69-e251-b83c" hidden="false" type="profile" targetId="3535-eaad-17bd-9418">
                   <modifiers>
                     <modifier type="set" value="Forward-Facing Twin Light Automatic Cannon" field="name"/>
-                  </modifiers>
+                  <modifier type="append" value="Same Target" field="459c-aa52-c6fb-811a" join=", "/></modifiers>
                 </infoLink>
               </infoLinks>
               <selectionEntryGroups>
@@ -6156,7 +6107,7 @@
         <categoryLink targetId="2d5e-e776-1751-6750" id="194f-147b-aa32-f251" primary="false" name="0. Rift "/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="86f8-4e65-2a89-a8df" hidden="false" defaultSelectionEntryId="53f7-1e03-212a-0cb7">
+        <selectionEntryGroup id="86f8-4e65-2a89-a8df" hidden="false" defaultSelectionEntryId="0d01-ce40-15dd-47f2">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="0d01-ce40-15dd-47f2">
               <costs>
@@ -6224,7 +6175,7 @@
         <categoryLink name="Basic Infantry" hidden="false" id="cafd-595d-5caf-13f2" targetId="ff5f-0036-a747-d5eb" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="515e-3892-13fc-99ef" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="515e-3892-13fc-99ef" hidden="false" defaultSelectionEntryId="fb44-353a-01ce-0824">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="fb44-353a-01ce-0824">
               <selectionEntryGroups>
@@ -7073,7 +7024,7 @@
         <categoryLink targetId="2d5e-e776-1751-6750" id="9fe0-4aa7-bf25-dc88" primary="false" name="0. Rift "/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="4854-4f94-758a-687b" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="4854-4f94-758a-687b" hidden="false" defaultSelectionEntryId="24db-0eea-08ff-c73e">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="24db-0eea-08ff-c73e">
               <costs>
@@ -7230,7 +7181,7 @@
         <categoryLink targetId="fbeb-a752-fa73-99f4" id="fcf0-a945-8a0e-ba5c" primary="true" name="Anti-tank Gun"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="a976-bca8-7205-5621" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="a976-bca8-7205-5621" hidden="false" defaultSelectionEntryId="5105-2e67-941a-6415">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="5105-2e67-941a-6415">
               <costs>
@@ -7318,7 +7269,7 @@
         <categoryLink targetId="58be-47d1-b7bf-61b1" id="e7da-ccb3-05fe-dfaf" primary="true" name="Field Artillery"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="fe7b-211a-13f2-3a7f" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="fe7b-211a-13f2-3a7f" hidden="false" defaultSelectionEntryId="83c1-241e-2d92-cba0">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="83c1-241e-2d92-cba0">
               <selectionEntries>
@@ -7333,7 +7284,7 @@
                     <infoLink name="Regular Soldier" id="95c2-d1ff-50c9-7eca" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -7400,7 +7351,7 @@
                     <infoLink name="Veteran Soldier" id="ac4c-76e6-d5c7-49be" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -7487,7 +7438,7 @@
         <categoryLink targetId="fbeb-a752-fa73-99f4" id="30e1-6241-d587-fc8c" primary="true" name="Anti-tank Gun"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="860f-1243-77be-03bd" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="860f-1243-77be-03bd" hidden="false" defaultSelectionEntryId="73a6-2284-9a19-b24f">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="73a6-2284-9a19-b24f">
               <costs>
@@ -7605,7 +7556,7 @@
         <categoryLink targetId="58be-47d1-b7bf-61b1" id="f4b4-4512-0370-d7a3" primary="true" name="Field Artillery"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="2e45-65b9-bfd1-d59e" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="2e45-65b9-bfd1-d59e" hidden="false" defaultSelectionEntryId="3f9e-c159-b826-206e">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="3f9e-c159-b826-206e">
               <selectionEntries>
@@ -7729,7 +7680,7 @@
         <categoryLink targetId="58be-47d1-b7bf-61b1" id="afe9-e5a3-75c3-aef9" primary="true" name="Field Artillery"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="4ccd-27db-fb0b-e232" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="4ccd-27db-fb0b-e232" hidden="false" defaultSelectionEntryId="f7ef-65f9-b562-2184">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="f7ef-65f9-b562-2184">
               <selectionEntries>
@@ -7744,7 +7695,7 @@
                     <infoLink name="Regular Soldier" id="1c28-138d-718d-ca7c" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -7816,7 +7767,7 @@
                     <infoLink name="Veteran Soldier" id="7a17-23d5-5f11-52df" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -7913,7 +7864,7 @@
         <categoryLink targetId="fbeb-a752-fa73-99f4" id="79a5-4eb3-eb43-3daf" primary="true" name="Anti-tank Gun"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="3165-261b-f407-266c" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="3165-261b-f407-266c" hidden="false" defaultSelectionEntryId="a264-376d-6e2e-8066">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="a264-376d-6e2e-8066">
               <costs>
@@ -8018,7 +7969,7 @@
         <categoryLink name="Automated Infantry Platoon: Bombardier Platforms" hidden="false" id="e588-e5ff-542c-bf46" targetId="8aea-fc8a-46f0-30e7" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="e01f-d1d4-306a-9fc3" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="e01f-d1d4-306a-9fc3" hidden="false" defaultSelectionEntryId="e479-bd4f-6e6a-1ec5">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="e479-bd4f-6e6a-1ec5">
               <costs>
@@ -8057,7 +8008,7 @@
         <categoryLink name="Automated Infantry Platoon: Lancer Platforms" hidden="false" id="55b6-26ed-01bd-14ab" targetId="546a-f18c-5fd4-119d" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="bfeb-3360-9cd7-75eb" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="bfeb-3360-9cd7-75eb" hidden="false" defaultSelectionEntryId="e93b-e6dd-c45b-7f4a">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="e93b-e6dd-c45b-7f4a">
               <costs>
@@ -8097,11 +8048,11 @@
         <categoryLink targetId="ae8b-bb17-e2a6-8e2a" id="3d39-c37f-7e4b-1523" primary="false" name="Mortar team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="83da-0b01-552c-f20e" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="83da-0b01-552c-f20e" hidden="false" defaultSelectionEntryId="c147-c95e-874a-f324">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Inexperienced" hidden="false" id="5eba-31a0-0569-3eec">
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapons" id="9040-e794-7a0d-4d7a" hidden="false" defaultSelectionEntryId="eb1f-3f79-b731-4aba" sortIndex="2">
+                <selectionEntryGroup name="Weapons" id="9040-e794-7a0d-4d7a" hidden="false" defaultSelectionEntryId="d087-6729-5c1c-ae98" sortIndex="2">
                   <selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="Light Mortar" hidden="false" id="d087-6729-5c1c-ae98" sortIndex="2">
                       <infoLinks>
@@ -8132,7 +8083,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="d68f-f6a8-0768-a800">
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapons" id="1388-c4b7-78ed-9852" hidden="false" defaultSelectionEntryId="eb1f-3f79-b731-4aba">
+                <selectionEntryGroup name="Weapons" id="1388-c4b7-78ed-9852" hidden="false" defaultSelectionEntryId="948f-0eac-30e1-7c34">
                   <selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="Light Mortar" hidden="false" id="948f-0eac-30e1-7c34" sortIndex="2">
                       <infoLinks>
@@ -8163,7 +8114,7 @@
             </selectionEntry>
             <selectionEntry type="upgrade" import="true" name="Regular" hidden="false" id="c147-c95e-874a-f324">
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapons" id="d6e8-2dc4-d9ae-2c34" hidden="false" defaultSelectionEntryId="eb1f-3f79-b731-4aba" sortIndex="2">
+                <selectionEntryGroup name="Weapons" id="d6e8-2dc4-d9ae-2c34" hidden="false" defaultSelectionEntryId="78fb-a774-ba00-592b" sortIndex="2">
                   <selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="Light Mortar" hidden="false" id="78fb-a774-ba00-592b" sortIndex="2">
                       <infoLinks>
@@ -8213,7 +8164,7 @@
         <categoryLink targetId="ae8b-bb17-e2a6-8e2a" id="07c2-960a-f547-ff48" primary="true" name="Mortar team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="47b1-eb1c-93e6-11e5" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="47b1-eb1c-93e6-11e5" hidden="false" defaultSelectionEntryId="2b2b-f9fe-f299-99df">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="8100-d9be-7920-c0f9">
               <selectionEntries>
@@ -8228,7 +8179,7 @@
                     <infoLink name="Veteran Soldier" id="d1f6-0174-ad69-5e4d" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -8257,7 +8208,7 @@
                     <infoLink name="Regular Soldier" id="361d-6ee7-4f32-138e" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -8299,7 +8250,7 @@
         <categoryLink targetId="ae8b-bb17-e2a6-8e2a" id="8773-72e7-dad3-7bde" primary="true" name="Mortar team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="369a-7b50-cf07-a603" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="369a-7b50-cf07-a603" hidden="false" defaultSelectionEntryId="9789-13ed-5aad-4468">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Inexperienced" hidden="false" id="7792-989c-edb2-6f29">
               <costs>
@@ -8325,7 +8276,7 @@
                     <infoLink name="Veteran Soldier" id="eea0-7c35-3c71-2618" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -8353,7 +8304,7 @@
                     <infoLink name="Regular Soldier" id="e597-0b7d-fee1-d2f1" hidden="false" type="profile" targetId="5395-0e45-1815-2a5b">
                       <modifiers>
                         <modifier type="set" value="Spotter" field="name"/>
-                      </modifiers>
+                      <modifier type="append" value="Spotters" field="157b-681f-01cf-4ca5" join=", "/></modifiers>
                     </infoLink>
                   </infoLinks>
                 </selectionEntry>
@@ -8381,7 +8332,7 @@
         <categoryLink targetId="7c55-0848-255c-9962" id="d889-b755-198e-7d02" primary="true" name="Flamethrower Teams"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="5a6a-8399-e4ac-2a97" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="5a6a-8399-e4ac-2a97" hidden="false" defaultSelectionEntryId="740b-e770-71c3-652d">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="4284-0389-8524-e2b1">
               <costs>
@@ -8419,7 +8370,7 @@
         <categoryLink targetId="2f03-42ea-6b7c-b39f" id="6470-19a7-3c63-d9d4" primary="true" name="Machine Gun team"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="5521-b69a-42f6-902e" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="5521-b69a-42f6-902e" hidden="false" defaultSelectionEntryId="9718-e808-d210-db03">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Inexperienced" hidden="false" id="578e-2d35-300a-3bbf">
               <costs>
@@ -8486,11 +8437,11 @@
         <categoryLink name="Medic" hidden="false" id="790e-7e5f-1b51-fa35" targetId="bdda-69c3-3ea3-0422" primary="true"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="8742-7dd4-2fec-177b" hidden="false" defaultSelectionEntryId="e9e9-9640-4026-6d7f">
+        <selectionEntryGroup id="8742-7dd4-2fec-177b" hidden="false" defaultSelectionEntryId="7513-890f-fd3f-8cf9">
           <selectionEntries>
             <selectionEntry type="upgrade" import="true" name="Veteran" hidden="false" id="7513-890f-fd3f-8cf9">
               <selectionEntryGroups>
-                <selectionEntryGroup name="Weapons" id="c1b8-abc4-3763-0ded" hidden="false" defaultSelectionEntryId="beae-e42c-289f-b98a" sortIndex="2">
+                <selectionEntryGroup name="Weapons" id="c1b8-abc4-3763-0ded" hidden="false" defaultSelectionEntryId="088d-4ef6-f8b2-6ce9" sortIndex="2">
                   <selectionEntries>
                     <selectionEntry type="upgrade" import="true" name="Pistol" hidden="false" id="088d-4ef6-f8b2-6ce9" sortIndex="1">
                       <infoLinks>
@@ -8564,7 +8515,7 @@
                     <infoLink name="Veteran Soldier" id="5bf8-fd35-323f-4eb4" hidden="false" type="profile" targetId="1bb7-4c85-8365-d443">
                       <modifiers>
                         <modifier type="set" value="NCO" field="name"/>
-                        <modifier type="append" value="Medic" field="157b-681f-01cf-4ca5" join=", "/>
+                        <modifier type="append" value="Medics" field="157b-681f-01cf-4ca5" join=", "/>
                       </modifiers>
                     </infoLink>
                   </infoLinks>
@@ -8890,7 +8841,7 @@
         <characteristic name="Exhausted Penalty" typeId="022f-f9d9-19e8-c22b">Loses the Fast special rule. May not be issued Run Orders.</characteristic>
       </characteristics>
     </profile>
-  </sharedProfiles>
+  <profile name="Close Combat Blades" typeId="66fc-f9ed-9d18-2f1d" typeName="Weapon" hidden="false" id="8078-c3d7-aa42-710a"><characteristics><characteristic name="Range" typeId="295a-27ae-9677-c2ce">Close Quarters</characteristic><characteristic name="Shots" typeId="5af9-7b77-35d5-906a">-</characteristic><characteristic name="Pen" typeId="4c7c-9b45-83b4-cda4">+1</characteristic><characteristic name="Special Rules" typeId="459c-aa52-c6fb-811a">Close Quarters only, Tough Fighters</characteristic></characteristics></profile></sharedProfiles>
   <sharedRules>
     <rule name="First off the Line" id="dccb-47b3-79db-e576" hidden="false">
       <description>This unit suffers a -1 to &quot;hit&quot; modifier when shooting.</description>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="8" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
+<gameSystem id="a8d3-645d-2f6f-d49e" name="Konflikt &apos;47 (2nd Edition)" revision="11" battleScribeVersion="2.03" type="gameSystem" xmlns="http://www.battlescribe.net/schema/gameSystemSchema">
   <publications>
     <publication id="9a47-ac76-pubN65784" name="Soviet Bloc  List PDF" shortName="Rulebook"/>
     <publication id="5959-2202-86cc-49f3" name="British Commonwealth List PDF" shortName="Rulebook"/>
@@ -1709,7 +1709,7 @@ Surging die if desired, but one of the Rift
 Dice used is lost; deduct one from the Hero’s
 Rift Mastery points.</description>
     </rule>
-    <rule name="Officer" id="8450-b752-3dac-fd9f" hidden="false">
+    <rule name="Officers" id="8450-b752-3dac-fd9f" hidden="false">
       <description>Rank                                 Morale Bonus    Extra Orders   Range
 Platoon Commander        +2                       2                     6&quot;
 Company Commander     +2                       4                    12&quot;
@@ -1751,7 +1751,7 @@ Officers must start their turn on the table to use
 the Snap to Action! ability, and may not use it
 more than once per Game Turn.</description>
     </rule>
-    <rule name="Medic" id="bad6-4f72-a639-74e0" hidden="false">
+    <rule name="Medics" id="bad6-4f72-a639-74e0" hidden="false">
       <description>A Medic Team consists of a Field
 Medic and can include assistants such
 as orderlies and stretcher-bearers. If
@@ -1997,9 +1997,9 @@ Pintle-mounted machine Guns have the Flak special rule, and firing a Flak weapon
     <rule name="Bulky" id="4c38-3b58-6478-75d3" hidden="false">
       <description>May not be mounted in Transports.</description>
     </rule>
-  <rule name="Limited Intelligence" id="b3fe-5983-9ec2-a335" hidden="false"><description>This unit may never capture, control, or pick up Objectives (including Intelligence Markers) in scenarios that use them. Its presence still prevents enemy units from capturing or controlling Objectives if within 3&quot;.</description></rule><rule name="Emplacement" id="71e3-0e4a-8708-cacf" hidden="false"><description>This unit starts the game with an Immobilised result. In scenarios that do not normally allow units to start on the table, place this unit within 6&quot; of your DZE.</description></rule><rule name="Spotter" id="f7cd-743f-c314-77d8" hidden="false"><description>A Spotter is a single, unarmed model with the Infiltrator special rule. It is part of the Mortar or Artillery unit that purchased it, but is not one of the crew and cannot be placed within coherency of them. The gun and its Spotter count as a single unit with one Order Die: each turn either the crew or the Spotter can be given an Order, but not both. A Spotter that has not been assigned an Order Die always counts as Down, and it can never Assault or fire at enemy units.
+  <rule name="Limited Intelligence" id="b3fe-5983-9ec2-a335" hidden="false"><description>This unit may never capture, control, or pick up Objectives (including Intelligence Markers) in scenarios that use them. Its presence still prevents enemy units from capturing or controlling Objectives if within 3&quot;.</description></rule><rule name="Emplacement" id="71e3-0e4a-8708-cacf" hidden="false"><description>This unit starts the game with an Immobilised result. In scenarios that do not normally allow units to start on the table, place this unit within 6&quot; of your DZE.</description></rule><rule name="Spotters" id="f7cd-743f-c314-77d8" hidden="false"><description>A Spotter is a single, unarmed model with the Infiltrator special rule. It is part of the Mortar or Artillery unit that purchased it, but is not one of the crew and cannot be placed within coherency of them. The gun and its Spotter count as a single unit with one Order Die: each turn either the crew or the Spotter can be given an Order, but not both. A Spotter that has not been assigned an Order Die always counts as Down, and it can never Assault or fire at enemy units.
 
-If an Indirect Fire weapon is fired by Veteran or Regular crew, they are assumed to also see whatever any Spotter in your force can see. A Spotter can only spot for one Indirect Fire weapon per Game Turn, and switching to a different Spotter in a following turn resets Ranging In. If the gun or its team is destroyed, the Spotter is removed as a casualty. Spotters are ignored for victory conditions.</description></rule><rule name="Improved HE" id="05b0-65d5-a31e-ca32" hidden="false"><description>The HE template of this Vehicle's Anti-tank Gun is 1&quot; larger than normal: HE (2&quot;) instead of HE (1&quot;) for a Light or Medium Anti-tank Gun, or HE (3&quot;) instead of HE (2&quot;) for a Heavy Anti-tank Gun.</description></rule></sharedRules>
+If an Indirect Fire weapon is fired by Veteran or Regular crew, they are assumed to also see whatever any Spotter in your force can see. A Spotter can only spot for one Indirect Fire weapon per Game Turn, and switching to a different Spotter in a following turn resets Ranging In. If the gun or its team is destroyed, the Spotter is removed as a casualty. Spotters are ignored for victory conditions.</description></rule><rule name="Improved HE" id="05b0-65d5-a31e-ca32" hidden="false"><description>The HE template of this Vehicle's Anti-tank Gun is 1&quot; larger than normal: HE (2&quot;) instead of HE (1&quot;) for a Light or Medium Anti-tank Gun, or HE (3&quot;) instead of HE (2&quot;) for a Heavy Anti-tank Gun.</description></rule><rule name="Same Target" id="3f18-e6c3-11c6-cc5a" hidden="false"><description>These weapons must be fired at the same target.</description></rule><rule name="Scoped Anti-tank Rifle" id="b919-b5b5-f4f0-9518" hidden="false"><description>The Team Leader retains the benefits of the Sniper special rule, except that the range of the Anti-tank Rifle remains 48&quot; when using the scope.</description></rule></sharedRules>
   <sharedProfiles>
     <profile name="Flamethrower (Vehicle)" typeId="66fc-f9ed-9d18-2f1d" typeName="Weapon" hidden="false" id="bd4a-8010-2475-3ff9">
       <characteristics>
